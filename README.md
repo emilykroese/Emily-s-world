@@ -314,6 +314,18 @@ Ik heb een raam toegevoegd voor light en dark mode. Ik wilde het interessant mak
 
 <img width="325" height="210" alt="Scherm­afbeelding 2026-11-26 om 12 38 14" src="https://github.com/user-attachments/assets/b3dc56ba-aebe-4a52-b79d-4a09e546f098" />
 
+Dit is de opdracht die ik met serenity gedaan hebt. We moesten elkaar ideeen aanvullen.
+
+<img width="250" height="175" alt="WhatsApp Image 2026-11-25 at 11 49 35" src="https://github.com/user-attachments/assets/074effa6-c9a5-4a82-93c4-4a26782a4693" />
+
+<img width="250" height="175" alt="WhatsApp Image 2026-11-25 at 11 49 35 (1)" src="https://github.com/user-attachments/assets/b2a3bf4d-7cbc-4519-92b2-779f17757d8a" />
+
+<img width="250" height="175" alt="WhatsApp Image 2026-11-25 at 11 49 35 (2)" src="https://github.com/user-attachments/assets/f16e3929-c1df-4ff4-9b80-3764c2de556a" />
+
+<img width="250" height="175" alt="WhatsApp Image 2026-11-25 at 11 49 34" src="https://github.com/user-attachments/assets/9583394b-8cd8-4b9f-9f7b-d3bf4d655226" />
+
+
+
 <h1> 27 nov </h1>
 
 Ik ben erg lang bezig geweest met het responsive maken met mijn site, maar het is uiteindelijk door middel van media querrys gelukt.
