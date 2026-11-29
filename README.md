@@ -314,6 +314,43 @@ Ik heb een raam toegevoegd voor light en dark mode
 
 <img width="325" height="210" alt="Scherm­afbeelding 2026-11-26 om 12 38 14" src="https://github.com/user-attachments/assets/b3dc56ba-aebe-4a52-b79d-4a09e546f098" />
 
+<h1> 27 nov </h1>
+
+Ik ben erg lang bezig geweest met het responsive maken met mijn site, maar het is uiteindelijk door middel van media querrys gelukt.
+Eerst zie je dat alles verkeerd stond, ook waren mijn foto's in css geplaatst ipv html waardoor ik de objecten niet van plek kon veranderen.
+
+
+<img width="250" height="450" alt="Scherm­afbeelding 2026-11-27 om 16 36 06" src="https://github.com/user-attachments/assets/4bd868ef-3adb-4196-9a66-8d2515a82eec" />
+
+<img width="250" height="210" alt="Scherm­afbeelding 2026-11-27 om 16 36 11" src="https://github.com/user-attachments/assets/86293b41-7c31-408c-aeb1-9146bd9d24e8" />
+
+<img width="325" height="215" alt="Scherm­afbeelding 2026-11-27 om 17 05 26" src="https://github.com/user-attachments/assets/51995f86-bf55-4687-9b61-c36af28cc384" />
+
+<img width="325" height="200" alt="Scherm­afbeelding 2026-11-27 om 17 05 54" src="https://github.com/user-attachments/assets/2fd998d2-3690-4d22-8cfe-9984245228a9" />
+
+<img width="325" height="200" alt="Scherm­afbeelding 2026-11-27 om 17 05 58" src="https://github.com/user-attachments/assets/54f1cce8-0b0d-4cf5-bd54-363169846074" />
+
+Dit is hoe ik de code die werkt gebruikt heb
+
+<img width="350" height="330" alt="Scherm­afbeelding 2026-11-27 om 17 17 03" src="https://github.com/user-attachments/assets/f69d59c0-9087-402b-bec2-35e49b228bb4" />
+
+<img width="250" height="210" alt="Scherm­afbeelding 2026-11-27 om 17 23 17" src="https://github.com/user-attachments/assets/5f01a7bb-ee5a-47ff-a152-58b00e93dad8" />
+
+Hier zie je alle code die ik gebruikt hebt. Ik heb dmv een rekensom de plaats van de objecten veranderen. Een docent had mij hierbij geholpen. Ik heb bij de @media steeds een kleiner scherm gemaakt en daarbij individueel de objecten herplaatst, zodat de objecten niet in elkaar of onder elkaar komen maar het zelfde blijven maar dan alleen in een kleinere variant. De verhouding moest ik dus blijven laten kloppen en dat heb ik op die manier gedaan.
+
+<img width="300" height="220" alt="Scherm­afbeelding 2026-11-27 om 17 31 01" src="https://github.com/user-attachments/assets/b87ace01-2d4d-4968-ad3a-5811ebb3a0a2" />
+
+<img width="300" height="200" alt="Scherm­afbeelding 2026-11-27 om 17 40 03" src="https://github.com/user-attachments/assets/fc2f9caf-4693-473d-add2-aa60f1d79648" />
+
+<img width="400" height="200" alt="Scherm­afbeelding 2026-11-27 om 17 44 44" src="https://github.com/user-attachments/assets/14cba6a6-93ee-468d-9c0b-32fd135ae7c7" />
+
+
+
+
+
+
+
+
 
 
 
