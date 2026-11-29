@@ -152,12 +152,12 @@ main {
 
 /* headphones */
 
-/* Standaard: light mode */
+/* headphones light mode */
 .headphones img {
   content: url("../images/headphones-light.png");
 }
 
-/* Dark mode */
+/*  headphones dark mode */
 html:has([value="dark-theme"]:checked) .headphones img {
   content: url("../images/headphones.png");
 }
@@ -165,8 +165,8 @@ html:has([value="dark-theme"]:checked) .headphones img {
 .headphones{
   border: none;
   position: absolute;
-  left: calc(50% - 60em);
-  top: 40vh;
+  left: calc(50% - 50em);
+  top: 45vh;
   width: 35em;
   height: auto;
   background: transparent;
@@ -181,20 +181,20 @@ picture, img{
 
 .controller{
   position: absolute;
-  left: calc(50% - 30em);
+  left: calc(50% - 20em);
   top: 50vh;
-  width: 30em;
+  width: 28em;
   border: none;
   background: transparent;
      z-index: 3;
 }
 
-/* Standaard: light mode */
+/*  controller light mode */
 .controller img {
   content: url("../images/ps5 controller pixel.png");
 }
 
-/* Dark mode */
+/*  controller dark mode */
 html:has([value="dark-theme"]:checked) .controller img {
   content: url("../images/ps5 controller-dark.png");
 }
@@ -209,12 +209,12 @@ display:contents;
 }
 .popcorn{
   position: absolute;
-  left: calc(50% - 30em);
+  left: calc(50% - 27em);
   top: 23vh;
   width: 18em;
   border: none;
   background: transparent;
-   z-index: 1;
+   z-index: 3;
 }
 
 /* Popcorn: light mode */
@@ -277,17 +277,17 @@ html:has([value="dark-theme"]:checked) .tv img {
   z-index: 0;
 }
 
-/* Raam - licht */
+/* Raam light mode */
 .raam img {
   content: url("../images/window-light.png");
 }
 
-/* Raam - donker */
+/* Raam dark mode */
 html:has([value="dark-theme"]:checked) .raam img {
   content: url("../images/window-dark.png");
 }
 
-/*
+/* oude content die ik waarschijnlijk niet meer nodig heb
 li:nth-of-type(5) button {
   height:20em;
   aspect-ratio:780/842;
@@ -588,6 +588,7 @@ li button:hover {
   }
 }
 
+/* nog kleinere desktops*/
 
 @media screen and (max-width: 600px) {
 
