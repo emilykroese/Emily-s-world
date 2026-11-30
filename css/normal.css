@@ -287,6 +287,77 @@ html:has([value="dark-theme"]:checked) .raam img {
   content: url("../images/window-dark.png");
 }
 
+
+
+.kat {
+    position: absolute;
+    left: calc(50% - -20em);
+    top: 60vh;
+    width: 16em;
+    border: none;
+    background: transparent;
+    z-index: 4;
+}
+
+.kat img {
+    width: 100%;
+    height: auto;
+}
+
+/* Light mode */
+.kat img {
+    content: url("../images/kat-light.png");
+}
+
+/* dark mode */
+html:has([value="dark-theme"]:checked) .pet img {
+    content: url("../images/kat-dark.png");
+}
+
+
+.kat {
+    position: relative;
+}
+
+.tekstballon {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: white;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 2px solid black;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.kat:hover .tekstballon {
+    opacity: 1;
+}
+
+.kat:hover img {
+    animation: kat-spring 0.4s ease-in-out infinite;
+    
+}
+
+@keyframes kat-spring {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+
+
 /* oude content die ik waarschijnlijk niet meer nodig heb
 li:nth-of-type(5) button {
   height:20em;
@@ -496,6 +567,13 @@ li button:hover {
     top: -2vh;
     z-index: 0;
   }
+
+  .kat {
+    left: calc(50% - -20em);
+    top: 60vh;
+    width: 16em;
+    z-index: 4;
+}
 }
 
 
@@ -542,6 +620,13 @@ li button:hover {
     width: 36em;
      z-index: 0;
   }
+
+    .kat {
+    left: calc(50% - -10em);
+    top: 60vh;
+    width: 10em;
+    z-index: 4;
+}
 }
 
 @media screen and (max-width: 700px) {
@@ -586,6 +671,13 @@ li button:hover {
     width: 36em;
      z-index: 0;
   }
+
+    .kat {
+    left: calc(50% - -15em);
+    top: 60vh;
+    width: 10em;
+    z-index: 4;
+}
 }
 
 /* nog kleinere desktops*/
@@ -673,5 +765,12 @@ li button:hover {
     top: 13vh;
     width: 25em;
   }
+
+    .kat {
+    left: calc(50% - -10em);
+    top: 60vh;
+    width: 8em;
+    z-index: 4;
+}
 }
 
