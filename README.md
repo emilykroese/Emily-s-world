@@ -357,6 +357,33 @@ Dus zoals je ziet dat wanneer ik het scherm kleiner maak schalen de objecten mee
 
 <img width="400" height="200" alt="Scherm­afbeelding 2026-11-27 om 17 44 44" src="https://github.com/user-attachments/assets/14cba6a6-93ee-468d-9c0b-32fd135ae7c7" />
 
+<img width="1249" height="854" alt="Scherm­afbeelding 2026-11-29 om 14 02 42" src="https://github.com/user-attachments/assets/11be44b2-b2c3-4c82-91dd-d099a9972a4e" />
+
+<img width="1246" height="846" alt="Scherm­afbeelding 2026-11-29 om 14 05 08" src="https://github.com/user-attachments/assets/8818ff4b-a102-4aa6-886f-b426e97d87f3" />
+
+Ik heb een kat toegevoegd, dit moet mijn kat voorstellen en ik wil het zo maken dat wanneer je erop klikt dat er dan een foto van mijn kat in beeld komt.
+Wanneer je over de kat hoovert springt de kat op en neer en komt er een tekstballon in beeld, dit is de code die ik daarvoor gebruikt heb.
+
+<img width="573" height="531" alt="Scherm­afbeelding 2026-11-29 om 14 14 28" src="https://github.com/user-attachments/assets/2d9f7396-af95-4a56-9d86-6e88c4136b37" />
+
+<img width="351" height="404" alt="Scherm­afbeelding 2026-11-29 om 14 23 00" src="https://github.com/user-attachments/assets/82ef6fe6-986d-4fa3-9218-510a309a7e97" />
+
+
+
+<h1> 30 nov </h1>
+
+<img width="275" height="500" alt="WhatsApp Image 2026-11-30 at 14 53 05" src="https://github.com/user-attachments/assets/b560117f-1997-43b0-aa2f-6409faf25cd3" />
+
+<img width="400" height="200" alt="Scherm­afbeelding 2026-11-30 om 15 01 43" src="https://github.com/user-attachments/assets/74bd232c-5ebb-4ca0-bd6d-e5618bcc1746" />
+
+<img width="300" height="120" alt="Scherm­afbeelding 2026-11-30 om 15 05 46" src="https://github.com/user-attachments/assets/531876de-f5ac-4c02-8422-b9eafdc1a730" />
+
+<img width="310" height="275" alt="Scherm­afbeelding 2026-12-01 om 12 03 54" src="https://github.com/user-attachments/assets/60462783-c48d-45e4-933a-7a45fd295d48" />
+
+
+
+
+
 
 
 
