@@ -380,6 +380,15 @@ Wanneer je over de kat hoovert springt de kat op en neer en komt er een tekstbal
 
 <img width="310" height="275" alt="Scherm­afbeelding 2026-12-01 om 12 03 54" src="https://github.com/user-attachments/assets/60462783-c48d-45e4-933a-7a45fd295d48" />
 
+Wat zijn HTML landmark role elements?
+ze zorgen voor een verdeling
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+dingen zoals h1, h2, 
+
+Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+Ik klik altijd op weigeren, na het volgen van de workshop sta ik nogsteeds hetzelfde erin, gewoon op weigeren klikken.
+
 
 
 
