@@ -42,7 +42,7 @@
          <nav>
         <ul>
         <li>
-  <button class="headphones">
+  <button popovertarget="headphone" class="headphones">
     <picture>
       <source
         srcset="/images/headphones.png"
@@ -51,9 +51,17 @@
       <img
         src="/images/headphones-light.png"
         alt="Headphones"
-      >
+      />
     </picture>
   </button>
+  <div id="headphone" popover> 
+  <h2> hallo </h2>
+  <p> music </p>
+<button popovertarget="headphone" popovertargetaction="hide"> 
+  close
+</button>
+  </div>
+
 </li>
 
             <!----
@@ -145,6 +153,46 @@
        </ul> 
 
       </nav>
+ <!----
+      <footer>
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <fieldset>
+             <legend>Jouw berichtje</legend>
+             <label>
+                Naam
+              <input type="text" name="naam" required>
+            </label>
+            
+            <legend>Even checken</legend>
+              <label>
+                Email
+                <input type="email" name="mail" required>
+              </label>
+
+            <label>
+            Berichtje
+            <textarea name="bericht" required></textarea>
+             </label>
+ 
+              </fieldset>
+          <label>
+          <input type="checkbox"> 
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+          <input type="checkbox" checked> 
+          Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+           <input type="hidden" name="access_key" value="9358eda0-a262-465d-a6ae-6b0c12efbfa9">
+              <button type="submit">versturen</button>
+      
+
+          
+  
+       </form>
+      </footer>
+
+       -->
     </main>
    
   </body>

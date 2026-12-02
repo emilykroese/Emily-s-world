@@ -16,7 +16,7 @@ fetch('https://digitaaltuintje.nl/webring.json')
           `<li><a class="${Object.keys(page)[0]}" href="${page[Object.keys(page)[0]].url}" title="Digitaal tuintje van ${page[Object.keys(page)[0]].name}"><span>${Object.keys(page)[0]}</span></a></li>`,
       )
       .reduce((accumulator, current) => accumulator + current)
-
+/*
     document
       .querySelector('footer')
       .insertAdjacentHTML(
@@ -24,7 +24,7 @@ fetch('https://digitaaltuintje.nl/webring.json')
         `<nav class="webring"><h2>Digitaal Tuintje Webring</h2><ul>${output}</ul></nav>`,
       )
   })
-
+*/
 /**
  *
  * @param {*} selector

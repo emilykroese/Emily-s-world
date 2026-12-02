@@ -3,11 +3,20 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "Pixelify";
+  src: url(../fonts/PixelifySans-VariableFont_wght.ttf);
+  font-size: large;
   font-weight: 400;
   font-style: normal;
 }
+
+h1{
+  font-family: "Pixelify";
+  font-size: 40px;
+  
+
+}
+
 
 /**************************
 * MARK: Custom properties
@@ -133,8 +142,87 @@ header {
 * MARK: Footer
 **************************/
 
+/**************************
+* MARK: contactformulier
+**************************/
+
+/*
 footer {
+    display: flex;
+    justify-content: center;
+    padding: 3em 1em;
+    margin-top: 2em;
 }
+form {
+    max-width: 30em;
+    width: 90%;
+}
+
+label {
+ display: grid;
+}
+
+label:has(input[type="checkbox"]) {
+ display: flex;
+}
+
+textarea {
+ field-sizing: content;
+ min-height: 10lh;
+ padding:  1em;
+ caret-color: deeppink;
+}
+
+input, textarea {
+ font: inherit;
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+ background: lightpink;
+ margin-block-end: 1em;
+}
+
+legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: .5em 1em 0;
+    font-weight: bold;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: .2em solid deeppink;
+    outline-offset: .2em;
+}
+
+html {
+    --bg-invalid:var(--bg-invalid);
+    --bg-valid: yellow;
+    --highlight-valid: green;
+    --highlight-invalid: var(--highlight-invalid);
+}
+
+input[type="text"]:valid,
+input[type="email"]:valid,
+textarea:valid {
+    border: 1px solid var(--highlight-valid);
+}
+
+input[type="text"]:valid:focus,
+input[type="email"]:valid:focus,
+textarea:valid:focus {
+    outline: .2em solid var(--highlight-valid);
+}
+*/
 
 /**************************
 * MARK: Main
@@ -356,7 +444,9 @@ html:has([value="dark-theme"]:checked) .pet img {
     }
 }
 
-
+footer{
+ 
+}
 
 /* oude content die ik waarschijnlijk niet meer nodig heb
 li:nth-of-type(5) button {
@@ -574,6 +664,9 @@ li button:hover {
     width: 16em;
     z-index: 4;
 }
+
+
+
 }
 
 
