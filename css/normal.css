@@ -538,6 +538,16 @@ li button:hover {
 **************************/
 
 
+#charlie img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  
+}
+
+
+
 [popover] {
 position: fixed;
 inset: 0;
@@ -548,7 +558,8 @@ border: solid;
 padding: 0.25em;
 overflow: auto;
 color: plum;
-background-color: blueviolet;
+background-color: blueviolet, blue;
+font-family:"Pixelify";
 }
 
 
@@ -822,22 +833,36 @@ footer {
     justify-content: center;
     padding: 3em 1em;
     margin-top: 2em;
+    border-radius: 12px;
 }
 form {
     max-width: 30em;
     width: 90%;
+    font-family:"Pixelify";
+    border-radius: 12px;
 }
 
 label {
  display: flex;
 }
+
+form label{
+  display: grid;
+  gap: .4em;
+  margin-bottom: 1em;
+  font-family:"Pixelify";
+  border-radius: 12px;
+}
+
 form label:has(textarea) {
     display: grid;
+    font-family:"Pixelify";
 }
 
 
 label:has(input[type="checkbox"]) {
  display: flex;
+ font-family:"Pixelify";
 }
 
 textarea {
@@ -845,15 +870,20 @@ textarea {
  min-height: 10lh;
  padding:  1em;
  caret-color: deeppink;
+ font-family:"Pixelify";
+ border-radius: 12px;
+
 }
 
 input, textarea {
- font: inherit;
+font-family:"Pixelify";
+ border-radius: 12px;
 }
 
 fieldset {
  border: none;
  padding: 1em;
+  border-radius: 12px;
 }
 
 fieldset {
@@ -861,14 +891,18 @@ fieldset {
  padding: 1em;
  background: lightpink;
  margin-block-end: 1em;
+  border-radius: 12px;
 }
 
 legend {
+    font-family:"Pixelify";
     background: inherit;
     width: 100%;
     margin: 0 -1em;
     padding: .5em 1em 0;
     font-weight: bold;
+     border-radius: 12px;
+   
 }
 
 input[type="text"]:focus,
@@ -876,6 +910,7 @@ input[type="email"]:focus,
 textarea:focus {
     outline: .2em solid deeppink;
     outline-offset: .2em;
+    
 }
 
 html {
@@ -899,7 +934,7 @@ textarea:valid:focus {
 
 
 
-/* Contact knop */
+/* --------Contact knop-------- */
 .contact-button {
     display: inline-block;
     padding: .8em 1.5em;
@@ -909,15 +944,16 @@ textarea:valid:focus {
     position:absolute;
     left: 1em;
     top: 10em;
+    font-family:"Pixelify";
 }
 
-/* Checkbox verbergen */
+/* checkbox verbergen */
 .contact-toggle {
     position: absolute;
     opacity: 0;
 }
 
-/* Donkere achtergrond */
+/* donkere achtergrond */
 .contact-overlay {
     display: none;
     position: fixed;
@@ -934,7 +970,7 @@ textarea:valid:focus {
     display: flex;
 }
 
-/* Het formulier zelf */
+/* het formulier zelf */
 .contact-popup {
     position: relative;
     background: var(--contactachtergrond);
@@ -976,3 +1012,5 @@ textarea:valid:focus {
 :root:has(input[value="dark-theme"]:checked) .contact-popup fieldset {
     background: var(--contactvlak);
 }
+
+

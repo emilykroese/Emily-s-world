@@ -69,75 +69,119 @@
           </li> -->
             
           <li> 
-            <button class="controller">  
+            <button popovertarget="control" class="controller">  
               <picture>
                 <source 
                 srcset="/images/controller-dark.png" 
                 media="(prefers-color-scheme: dark)">
             <img src="/images/ps5 controller pixel.png"
-             alt="controller">
+             alt="controller"
+             />
              </picture>
             </button>
-            
+            <div id="control" popover>
+              <h2> games</h2>
+              <p> mijn favoriete games</p>
+              <button popovertarget="control" popovertargetaction="hide">
+                close
+              </button>
+            </div>
+
             <!----
             <img class="controller" src="/images/ps5 controller pixel.png" alt="ps5controller"></li>
            -->
 
           <li>
-            <button class="popcorn"> 
+            <button popovertarget="pop" class="popcorn"> 
               <picture>
                 <source
                 srcset="/images/popcorn-img-dark.png"
                 media="(prefers-color-scheme: dark)">
                 <img src="/images/popcorn-img-light.png"
-                alt="popcorn">
+                alt="popcorn"
+                />
               </picture>
             </button>
+            <div id="pop" popover>
+              <h2> snacks </h2>
+              <p>blablabla</p>
+              <button popovertarget="pop" popovertargetaction="hide">
+                close
+              </button>
+            </div>
             <!-- <picture>
               <source srcset="/images/popcorn-img-dark.png" media="(prefers-color-scheme: dark)">
               <img class="popcorn" src="/images/popcorn-img-light.png" alt="popcorn">
             </picture> -->
           </li>
           <li> 
-            <button class="noodles">
+            <button popovertarget="ramen" class="noodles">
               <picture>
                 <source
                 srcset="/images/noodles.png"
                 media="(prefers-color-scheme: dark)">
                 <img src="/images/noodles-light.png"
-                alt="noodles">
-              </picture>
+                alt="noodles"
+                />
+                 </picture>
+                 </button>
+                <div id="ramen" popover>
+                  <h2> food </h2>
+                  <p> blabla </p>
+                  <button popovertarget="ramen" popovertargetaction="hide">
+                    close
+                  </button>
+                </div>
+             
             </button> 
             <!-- 
             <img class="noodles" src="/images/noodles.png" alt="noodles"> 
             -->
           </li> 
+
+
           <li>
-            <button class="tv">
+            <button popovertarget="televisie" class="tv">
               <picture>
                 <source
                 srcset="/images/tv-dark.png"
                 media="(prefers-color-scheme: dark)">
                 <img src="/images/tv-light.png"
-                alt="tv">         
+                alt="tv"
+                />         
               </picture>
             </button>
+            <div id="televisie" popover>
+              <h2>favoriete films</h2>
+              <p>blablabla</p>
+              <button popovertarget="televisie" popovertargetaction="hide">
+                close
+              </button>
+            </div>
 
           </li>
            <li>
-            <button class="raam">
+            <button popovertarget="buiten" class="raam">
               <picture>
                 <source
                 srcset="/images/window-dark.png"
                  media="(prefers-color-scheme: dark)">
                  <img src="/images/window-light.png"
-                 alt="raam">
+                 alt="raam"
+                 />
                </picture>
             </button>
+            <div id="buiten" popover>
+              <h2> plekken</h2>
+              <p>blablabla</p>
+              <button popovertarget="buiten" popovertargetaction="hide">
+                close
+              </button>
+            </div>
           </li>
 
   <li>
-            <button class="kat">
+            <button popovertarget="charlie" class="kat">
               <picture>
                 <source
                 srcset="/images/kat-dark.png"
@@ -147,6 +191,18 @@
                </picture>
                 <span class="tekstballon">Miauw! </span>
             </button>
+
+            <div id="charlie" popover>
+              <h2> mijn kat</h2>
+              <img src="./images/charl.jpeg" alt="mijn kat"/>
+              <img src="./images/charlie-2.jpeg"/>
+              <img src="./images/charlie-3.jpeg"/>
+              <img src="./images/charlie-4.jpeg"/>
+              <p> blablabla</p>
+              <button popovertarget="charlie" popovertargetaction="hide">
+                close
+              </button>
+            </div>
           </li>
 
 
@@ -171,13 +227,13 @@
 
         <form action="https://api.web3forms.com/submit" method="POST">
           <fieldset>
-             <legend>Jouw berichtje</legend>
+             <legend>♥ Jouw berichtje ♥</legend>
              <label>
                 Naam
               <input type="text" name="naam" required>
             </label>
             
-            <legend>Even checken</legend>
+            <legend></legend>
               <label>
                 Email
                 <input type="email" name="mail" required>
