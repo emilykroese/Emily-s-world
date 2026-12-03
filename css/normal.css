@@ -41,6 +41,9 @@ html {
  --achterwand: light-dark(rgb(182, 249, 220), rgb(98, 153, 169));
  --zijmuur: light-dark(rgb(9, 206, 206), rgb(45, 72, 80));
  --lijn: light-dark(rgb(0, 102, 102), rgb(28, 45, 50));
+ --contactbutton: light-dark(rgb(108, 210, 210), rgb(29, 42, 99));
+ --contactachtergrond: light-dark(rgb(0, 220, 190), rgb(129, 71, 118));
+ --contactvlak: light-dark(rgb(123, 68, 242), rgb(62, 42, 79));
 
   @media (prefers-color-scheme:dark);
 
@@ -142,87 +145,7 @@ header {
 * MARK: Footer
 **************************/
 
-/**************************
-* MARK: contactformulier
-**************************/
 
-/*
-footer {
-    display: flex;
-    justify-content: center;
-    padding: 3em 1em;
-    margin-top: 2em;
-}
-form {
-    max-width: 30em;
-    width: 90%;
-}
-
-label {
- display: grid;
-}
-
-label:has(input[type="checkbox"]) {
- display: flex;
-}
-
-textarea {
- field-sizing: content;
- min-height: 10lh;
- padding:  1em;
- caret-color: deeppink;
-}
-
-input, textarea {
- font: inherit;
-}
-
-fieldset {
- border: none;
- padding: 1em;
-}
-
-fieldset {
- border: none;
- padding: 1em;
- background: lightpink;
- margin-block-end: 1em;
-}
-
-legend {
-    background: inherit;
-    width: 100%;
-    margin: 0 -1em;
-    padding: .5em 1em 0;
-    font-weight: bold;
-}
-
-input[type="text"]:focus,
-input[type="email"]:focus,
-textarea:focus {
-    outline: .2em solid deeppink;
-    outline-offset: .2em;
-}
-
-html {
-    --bg-invalid:var(--bg-invalid);
-    --bg-valid: yellow;
-    --highlight-valid: green;
-    --highlight-invalid: var(--highlight-invalid);
-}
-
-input[type="text"]:valid,
-input[type="email"]:valid,
-textarea:valid {
-    border: 1px solid var(--highlight-valid);
-}
-
-input[type="text"]:valid:focus,
-input[type="email"]:valid:focus,
-textarea:valid:focus {
-    outline: .2em solid var(--highlight-valid);
-}
-*/
 
 /**************************
 * MARK: Main
@@ -305,12 +228,12 @@ display:contents;
    z-index: 3;
 }
 
-/* Popcorn: light mode */
+/* Popcorn light mode */
 .popcorn img {
   content: url("../images/popcorn-img-light.png");
 }
 
-/* Popcorn: dark mode */
+/* Popcorn dark mode */
 html:has([value="dark-theme"]:checked) .popcorn img {
   content: url("../images/popcorn-img-dark.png");
 }
@@ -325,12 +248,12 @@ html:has([value="dark-theme"]:checked) .popcorn img {
    z-index: 2;
 }
 
-/* Noodles: light mode */
+/* Noodles light mode */
 .noodles img {
   content: url("../images/noodles-light.png");
 }
 
-/* Noodles: dark mode */
+/* Noodles dark mode */
 html:has([value="dark-theme"]:checked) .noodles img {
   content: url("../images/noodles.png");
 }
@@ -392,7 +315,7 @@ html:has([value="dark-theme"]:checked) .raam img {
     height: auto;
 }
 
-/* Light mode */
+/* light mode */
 .kat img {
     content: url("../images/kat-light.png");
 }
@@ -402,11 +325,11 @@ html:has([value="dark-theme"]:checked) .pet img {
     content: url("../images/kat-dark.png");
 }
 
-
+/*
 .kat {
     position: relative;
 }
-
+*/
 .tekstballon {
     position: absolute;
     bottom: 100%;
@@ -607,6 +530,25 @@ li button:hover {
   filter: 
       drop-shadow(0 0 10px light-dark(rgb(255, 247, 19), rgb(255, 0, 255)))
       drop-shadow(0 0 20px light-dark(rgb(255, 247, 19), rgb(255, 0, 255)));
+}
+
+
+/**************************
+* MARK: popovers
+**************************/
+
+
+[popover] {
+position: fixed;
+inset: 0;
+width: 30em;
+height: 30em;
+margin: auto;
+border: solid;
+padding: 0.25em;
+overflow: auto;
+color: plum;
+background-color: blueviolet;
 }
 
 
@@ -823,6 +765,8 @@ li button:hover {
 /* Telefoon */
 @media screen and (max-width: 500px) {
 
+  
+
   .headphones {
     left: 1em;
     top: 46vh;
@@ -856,7 +800,7 @@ li button:hover {
   .raam {
     right: -8em;
     top: 13vh;
-    width: 25em;
+    width: 20em;
   }
 
     .kat {
@@ -867,3 +811,168 @@ li button:hover {
 }
 }
 
+
+/**************************
+* MARK: contactformulier
+**************************/
+
+
+footer {
+    display:flex;
+    justify-content: center;
+    padding: 3em 1em;
+    margin-top: 2em;
+}
+form {
+    max-width: 30em;
+    width: 90%;
+}
+
+label {
+ display: flex;
+}
+form label:has(textarea) {
+    display: grid;
+}
+
+
+label:has(input[type="checkbox"]) {
+ display: flex;
+}
+
+textarea {
+ field-sizing: content;
+ min-height: 10lh;
+ padding:  1em;
+ caret-color: deeppink;
+}
+
+input, textarea {
+ font: inherit;
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+}
+
+fieldset {
+ border: none;
+ padding: 1em;
+ background: lightpink;
+ margin-block-end: 1em;
+}
+
+legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: .5em 1em 0;
+    font-weight: bold;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: .2em solid deeppink;
+    outline-offset: .2em;
+}
+
+html {
+    --bg-invalid:var(--bg-invalid);
+    --bg-valid: yellow;
+    --highlight-valid: green;
+    --highlight-invalid: var(--highlight-invalid);
+}
+
+input[type="text"]:valid,
+input[type="email"]:valid,
+textarea:valid {
+    border: 1px solid var(--highlight-valid);
+}
+
+input[type="text"]:valid:focus,
+input[type="email"]:valid:focus,
+textarea:valid:focus {
+    outline: .2em solid var(--highlight-valid);
+}
+
+
+
+/* Contact knop */
+.contact-button {
+    display: inline-block;
+    padding: .8em 1.5em;
+    background: var(--contactbutton);
+    border-radius: 2em;
+    cursor: pointer;
+    position:absolute;
+    left: 1em;
+    top: 10em;
+}
+
+/* Checkbox verbergen */
+.contact-toggle {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Donkere achtergrond */
+.contact-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
+/* Popup zichtbaar maken */
+.contact-toggle:checked ~ .contact-overlay {
+    display: flex;
+}
+
+/* Het formulier zelf */
+.contact-popup {
+    position: relative;
+    background: var(--contactachtergrond);
+    color: black;
+    padding: 2em;
+    border-radius: 1em;
+    width: 90%;
+    max-width: 35em;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+/* Kruisje */
+.close-popup {
+    position: absolute;
+    top: .3em;
+    right: .7em;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+
+/* light mode */
+:root:has(input[value="light-theme"]:checked) .contact-popup {
+    background: var(--contactachtergrond);
+    color: black;
+}
+
+:root:has(input[value="light-theme"]:checked) .contact-popup fieldset {
+    background: var(--contactvlak);
+}
+
+/* darjk mode */
+:root:has(input[value="dark-theme"]:checked) .contact-popup {
+    background: var(--contactachtergrond);
+    color: white;
+}
+
+:root:has(input[value="dark-theme"]:checked) .contact-popup fieldset {
+    background: var(--contactvlak);
+}
