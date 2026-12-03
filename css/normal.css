@@ -190,6 +190,9 @@ picture, img{
   max-width: 100%;
 }
 
+/* controller*/
+
+
 .controller{
   position: absolute;
   left: calc(50% - 20em);
@@ -218,6 +221,9 @@ nav ul,nav ul li{
 display:contents;
 
 }
+
+/* popcorn*/
+
 .popcorn{
   position: absolute;
   left: calc(50% - 27em);
@@ -237,6 +243,8 @@ display:contents;
 html:has([value="dark-theme"]:checked) .popcorn img {
   content: url("../images/popcorn-img-dark.png");
 }
+
+/*noodles*/
 
 .noodles{
   position: absolute;
@@ -258,6 +266,8 @@ html:has([value="dark-theme"]:checked) .noodles img {
   content: url("../images/noodles.png");
 }
 
+/* tv */
+
 .tv{
   position: absolute;
   right: calc(50% - 25em);
@@ -277,6 +287,9 @@ html:has([value="dark-theme"]:checked) .noodles img {
 html:has([value="dark-theme"]:checked) .tv img {
   content: url("../images/tv-dark.png");
 }
+
+
+/*raam*/
 
 .raam{
   position: absolute;
@@ -298,7 +311,7 @@ html:has([value="dark-theme"]:checked) .raam img {
   content: url("../images/window-dark.png");
 }
 
-
+/*kat*/
 
 .kat {
     position: absolute;
@@ -330,6 +343,9 @@ html:has([value="dark-theme"]:checked) .pet img {
     position: relative;
 }
 */
+
+/*--------- kat styling tekst----------*/
+
 .tekstballon {
     position: absolute;
     bottom: 100%;
@@ -440,9 +456,7 @@ li:nth-of-type(3) button {
 }
 */ 
 
-ul{
-  list-style-type: none;
-}
+
 /*
 /* noodles */
 /*
@@ -517,6 +531,9 @@ li:nth-of-type(6) button {
 
 }
 */
+
+/* list styling*/
+
 ul{
   list-style-type: none;
 }
@@ -934,7 +951,7 @@ textarea:valid:focus {
 
 
 
-/* --------Contact knop-------- */
+/* --------Contact knop enzo-------- */
 .contact-button {
     display: inline-block;
     padding: .8em 1.5em;
@@ -992,6 +1009,8 @@ textarea:valid:focus {
     cursor: pointer;
 }
 
+
+/* dark en light mode voor de popup contactformulier*/
 
 /* light mode */
 :root:has(input[value="light-theme"]:checked) .contact-popup {
