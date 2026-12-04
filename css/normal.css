@@ -358,6 +358,12 @@ html:has([value="dark-theme"]:checked) .plant img {
     content: url(../images/plant-dark.png);
 }
 
+
+.plant:hover img {
+    animation: kat-spring 0.4s ease-in-out infinite;
+    
+}
+
 /*
 .kat {
     position: relative;
@@ -605,6 +611,13 @@ font-family:"Pixelify";
 /* kleinere desktops */
 @media screen and (max-width: 1200px) {
 
+  .plant{
+    top: -4vh;
+    left:calc(50% - 46em);
+    z-index: 3;
+    
+}
+
   .headphones {
     left: calc(50% - 40em);
     width: 30em;
@@ -629,7 +642,7 @@ font-family:"Pixelify";
   .noodles {
     right: calc(50% - 35em);
     width: 20em;
-    top:40vh;
+    top:35vh;
   }
 
   .tv {
@@ -648,7 +661,7 @@ font-family:"Pixelify";
 
   .kat {
     left: calc(50% - -20em);
-    top: 60vh;
+    top: 57vh;
     width: 16em;
     z-index: 4;
 }
@@ -660,6 +673,14 @@ font-family:"Pixelify";
 
 /* Tablet */
 @media screen and (max-width: 800px) {
+
+  .plant{
+    top: 8vh;
+    left:calc(50% - 37em);
+    z-index: 3;
+    width: 30em;
+    
+}
 
   .headphones {
     left: -1em;
@@ -712,6 +733,15 @@ font-family:"Pixelify";
 
 @media screen and (max-width: 700px) {
 
+    .plant{
+    top: 12vh;
+    left:calc(50% - 32em);
+    z-index: 3;
+    width: 25em;
+    z-index: 2;
+    
+}
+
   .headphones {
     left: -1em;
     top: 48vh;
@@ -721,14 +751,14 @@ font-family:"Pixelify";
 
   .controller {
     left: 20em;
-    top: 57vh;
+    top: 50vh;
     width: 20em;
       z-index: 3;
   }
 
   .popcorn {
-    left: 5em;
-    top: 36vh;
+    left: 7em;
+    top: 33vh;
     width: 12em;
      z-index: 2;
   }
@@ -741,21 +771,21 @@ font-family:"Pixelify";
 
   .tv {
     right: 10em;
-    top: 30vh;
+    top: 23vh;
     width: 27em;
      z-index: 1;
   }
 
   .raam {
     right: -15em;
-    top: 10vh;
+    top: 8vh;
     width: 36em;
      z-index: 0;
   }
 
     .kat {
     left: calc(50% - -15em);
-    top: 60vh;
+    top: 55vh;
     width: 10em;
     z-index: 4;
 }
@@ -788,7 +818,7 @@ font-family:"Pixelify";
 
   .noodles {
     right: 1em;
-    top: 49vh;
+    top: 44vh;
     width: 13em;
   }
 
