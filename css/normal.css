@@ -138,8 +138,7 @@ body::after {
 * MARK: Header
 **************************/
 
-header {
-}
+
 
 /**************************
 * MARK: Footer
@@ -383,9 +382,7 @@ html:has([value="dark-theme"]:checked) .pet img {
     }
 }
 
-footer{
- 
-}
+
 
 /* oude content die ik waarschijnlijk niet meer nodig heb
 li:nth-of-type(5) button {
