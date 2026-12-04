@@ -389,6 +389,35 @@ dingen zoals h1, h2,
 Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 Ik klik altijd op weigeren, na het volgen van de workshop sta ik nogsteeds hetzelfde erin, gewoon op weigeren klikken.
 
+<h1> 1 dec </h1>
+
+Ik heb een popover gemaakt voor wanneer je op de objecten klikt, dus als je op de kat klikt heb ik het zo gedaan dat er foto's van mijn kat te zien komen. Dit is nog lang niet klaar maar ik heb er gewoon alvast een begin aan gemaakt. Ik wilde ook nog een plantenpot toevoegen maar ik moet even later kijken of ik daar tijd voor heb. De popover maken was wel te doen, liz heeft me hierbij geholpen en online heb ik ook goede uitleg erover kunnen vinden en kunnen gebruiken. 
+Ook heb ik een contactformulier gemaakt. Ik heb het voor light en dark modus gemaakt zodat het thema wel erin blijft zitten en ik heb hier ook weer de pixel font gebruikt. Het contactformulier heeft lang geduurd om te maken, was best wel ingewikkeld maar is uiteindelijk een soort van gelukt. Het heeft de objecten wel een beetje van plek laten veranderen, geen idee waarom maar dat fix ik later wel. Het contactformulier heb ik een knop gemaakt want ik wilde hem niet gewoon zo in de kamer hebben, dit moest ik wel even uitzoeken hoe het moest maar het is een soort van gelukt, het was eigenlijk hetzelfde een beetje hoe ik de andere knoppen gemaakt had.
+In de les hebben we geoefend met een screenreader. De screenreader was zeker lastig te gebruiken maar na even oefenen is het wel wat beter te begrijpen.
+
+<img width="604" height="375" alt="Scherm­afbeelding 2026-12-02 om 12 06 45" src="https://github.com/user-attachments/assets/4378906a-11b2-4f72-8e66-db4ed049a0e9" />
+
+<img width="769" height="430" alt="Scherm­afbeelding 2026-12-02 om 12 06 55" src="https://github.com/user-attachments/assets/c35f4e96-ee42-454d-ba17-8e3a33abb8d5" />
+
+<img width="779" height="530" alt="Scherm­afbeelding 2026-12-02 om 12 11 40" src="https://github.com/user-attachments/assets/f60d703e-0356-4918-82a7-31d904ab041d" />
+
+<img width="1092" height="838" alt="Scherm­afbeelding 2026-12-02 om 12 18 30" src="https://github.com/user-attachments/assets/83e34d03-c051-4826-997e-7e9f333e0fdd" />
+
+<img width="207" height="219" alt="Scherm­afbeelding 2026-12-03 om 11 12 06" src="https://github.com/user-attachments/assets/9559dcb1-1eff-4645-a73c-ca597b69853a" />
+
+<img width="704" height="651" alt="Scherm­afbeelding 2026-12-03 om 11 12 10" src="https://github.com/user-attachments/assets/4d7e6909-ad8e-4956-b295-8ebae8cd7aed" />
+
+<img width="720" height="77" alt="Scherm­afbeelding 2026-12-03 om 11 56 18" src="https://github.com/user-attachments/assets/5e27405c-c585-4bea-ad1c-98a68ec2c483" />
+
+<img width="698" height="715" alt="Scherm­afbeelding 2026-12-03 om 12 12 21" src="https://github.com/user-attachments/assets/f681e209-17e4-4b11-ad93-01f50051a09e" />
+
+<img width="1319" height="787" alt="Scherm­afbeelding 2026-12-03 om 13 45 46" src="https://github.com/user-attachments/assets/10bbcd0c-cf5a-4827-80ac-087abb353b03" />
+
+<img width="772" height="619" alt="Scherm­afbeelding 2026-12-03 om 13 45 53" src="https://github.com/user-attachments/assets/6e892976-be31-46e6-b115-eaf751107e76" />
+
+<img width="724" height="561" alt="Scherm­afbeelding 2026-12-03 om 14 25 23" src="https://github.com/user-attachments/assets/107a33f6-80f0-4d28-83ba-63562c903599" />
+
+<img width="1504" height="848" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
 
 
 
