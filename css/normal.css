@@ -195,8 +195,8 @@ picture, img{
 .controller{
   position: absolute;
   left: calc(50% - 20em);
-  top: 50vh;
-  width: 28em;
+  top: 49vh;
+  width: 25em;
   border: none;
   background: transparent;
      z-index: 3;
@@ -315,7 +315,7 @@ html:has([value="dark-theme"]:checked) .raam img {
 .kat {
     position: absolute;
     left: calc(50% - -20em);
-    top: 60vh;
+    top: 55vh;
     width: 16em;
     border: none;
     background: transparent;
@@ -335,6 +335,27 @@ html:has([value="dark-theme"]:checked) .raam img {
 /* dark mode */
 html:has([value="dark-theme"]:checked) .pet img {
     content: url("../images/kat-dark.png");
+}
+
+/* plant*/
+
+.plant{
+   background: transparent;
+    border: none;
+    position:absolute;
+    top: -4vh;
+    left:calc(50% - 50em);
+    z-index: 3;
+}
+
+/* light mode */
+.plant img {
+    content: url("../images/plant-light.png");
+}
+
+/* dark mode */
+html:has([value="dark-theme"]:checked) .plant img {
+    content: url(../images/plant-dark.png);
 }
 
 /*
