@@ -617,18 +617,63 @@ li button:hover {
 
 
 
+/* LIGHT MODE */
 [popover] {
-position: fixed;
-inset: 0;
-width: 30em;
-height: 30em;
-margin: auto;
-border: solid;
-padding: 0.25em;
-overflow: auto;
-color: plum;
-background-color: blueviolet, blue;
-font-family:"Pixelify";
+    position: fixed;
+    inset: 0;
+    width: 30em;
+    height: 30em;
+    margin: auto;
+    padding: 2em;
+    overflow: auto;
+
+    background: #f3eaff;
+    color: #171329;
+    border: 3px solid #c9a9ed;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #d8c2f5;
+
+    font-family: "Pixelify";
+    text-align: center;
+}
+
+/* game stijl voor alle popovers */
+[popover] {
+    font-family: "Pixelify", sans-serif;
+    border-width: 4px;
+    box-shadow: 4px 4px 0 #c9a9ed;
+}
+
+/* titels */
+[popover] h2 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* game achtige knoppen */
+[popover] button {
+    padding: .7em 1.5em;
+    border: 2px solid currentColor;
+    border-radius: 0;
+    font-family: "Pixelify", sans-serif;
+    cursor: pointer;
+    transition: .2s;
+}
+
+[popover] button:hover {
+    transform: translateY(-3px);
+}
+
+/* DARK MODE */
+html:has([value="dark-theme"]:checked) [popover] {
+    background: #171329;
+    color: #ffffff;
+    border: 3px solid #8b5cf6;
+    box-shadow: 0 0 15px #8b5cf6;
+}
+
+html:has([value="dark-theme"]:checked) [popover] {
+    box-shadow: 0 0 12px #8b5cf6;
 }
 
 
@@ -1185,4 +1230,6 @@ textarea:valid:focus {
     background: var(--contactvlak);
 }
 
+
+/* game menu achtig ding voor fav game popup*/
 
