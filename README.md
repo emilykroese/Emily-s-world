@@ -417,7 +417,30 @@ In de les hebben we geoefend met een screenreader. De screenreader was zeker las
 
 <img width="724" height="561" alt="Scherm­afbeelding 2026-12-03 om 14 25 23" src="https://github.com/user-attachments/assets/107a33f6-80f0-4d28-83ba-63562c903599" />
 
+Hier was ik aan het testen met de screenreader:
+
 <img width="1504" height="848" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
+
+<h1> 3 dec </h1>
+ Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen.
+
+ 
+ <img width="1284" height="841" alt="Scherm­afbeelding 2026-12-04 om 09 45 00" src="https://github.com/user-attachments/assets/df78cbcc-a2a5-4a55-ad34-3f0026f8cb63" />
+ 
+ <img width="1269" height="862" alt="Scherm­afbeelding 2026-12-04 om 10 29 26" src="https://github.com/user-attachments/assets/0732daf1-9af5-4898-b3d0-a3594b598b30" />
+
+ <img width="1487" height="852" alt="Scherm­afbeelding 2026-12-04 om 10 37 51" src="https://github.com/user-attachments/assets/def2a084-f5ac-44ef-94dd-3419b3509440" />
+
+ Zo heb ik een animatie gemaakt
+
+ <img width="1176" height="854" alt="Scherm­afbeelding 2026-12-04 om 11 38 20" src="https://github.com/user-attachments/assets/c81e893b-3763-4f69-850d-9373606f015d" />
+
+ Als feedback had ik gekregen om padding toe te voegen, mijn titel stond te erg tegen de zijkanten aan dus dat ga ik nog veranderen. Ook kan ik nog een beetje dingen gaan toevoegen aan het contact formulier en misschien dus wat meer in de hoogte toevoegen. Voor de rest was het prima en nu moet ik gewoon de popups gaan invullen.
+
+
+
+ 
+
 
 
 
