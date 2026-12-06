@@ -17,7 +17,9 @@ h1{
 
 }
 
-
+h1{
+  padding-left: 2em;
+}
 /**************************
 * MARK: Custom properties
 **************************/
@@ -45,7 +47,9 @@ html {
  --contactachtergrond: light-dark(rgb(0, 220, 190), rgb(129, 71, 118));
  --contactvlak: light-dark(rgb(123, 68, 242), rgb(62, 42, 79));
 
-  @media (prefers-color-scheme:dark);
+  @media (prefers-color-scheme:dark){
+
+  }
 
 }
 
@@ -84,6 +88,7 @@ body {
   overflow-x: hidden;
   position: relative;
   isolation: isolate;
+  overflow: hidden;
 
   
 
@@ -337,6 +342,8 @@ html:has([value="dark-theme"]:checked) .pet img {
     content: url("../images/kat-dark.png");
 }
 
+
+
 /* plant*/
 
 .plant{
@@ -409,7 +416,28 @@ html:has([value="dark-theme"]:checked) .plant img {
     }
 }
 
+.kat img {
+  animation: wiebelen 0.5s ease-in-out infinite;
+}
 
+@keyframes wiebelen {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+.plant img {
+    animation: kat-spring .6s ease-in-out infinite;
+}
+
+@keyframes kat-spring {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
 
 /* oude content die ik waarschijnlijk niet meer nodig heb
 li:nth-of-type(5) button {
@@ -602,6 +630,83 @@ color: plum;
 background-color: blueviolet, blue;
 font-family:"Pixelify";
 }
+
+
+/* donkere achtergrond bij popups allemaal */
+
+html:has(#charlie:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#plantje:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#pop:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#headphone:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#control:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#ramen:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#televisie:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+html:has(#buiten:popover-open)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+
 
 
 /**************************
