@@ -395,23 +395,25 @@ Ik heb een popover gemaakt voor wanneer je op de objecten klikt, dus als je op d
 Ook heb ik een contactformulier gemaakt. Ik heb het voor light en dark modus gemaakt zodat het thema wel erin blijft zitten en ik heb hier ook weer de pixel font gebruikt. Het contactformulier heeft lang geduurd om te maken, was best wel ingewikkeld maar is uiteindelijk een soort van gelukt. Het heeft de objecten wel een beetje van plek laten veranderen, geen idee waarom maar dat fix ik later wel. Het contactformulier heb ik een knop gemaakt want ik wilde hem niet gewoon zo in de kamer hebben, dit moest ik wel even uitzoeken hoe het moest maar het is een soort van gelukt, het was eigenlijk hetzelfde een beetje hoe ik de andere knoppen gemaakt had.
 In de les hebben we geoefend met een screenreader. De screenreader was zeker lastig te gebruiken maar na even oefenen is het wel wat beter te begrijpen.
 
-<img width="604" height="375" alt="Scherm­afbeelding 2026-12-02 om 12 06 45" src="https://github.com/user-attachments/assets/4378906a-11b2-4f72-8e66-db4ed049a0e9" />
+<img width="300" height="200" alt="Scherm­afbeelding 2026-12-02 om 12 06 45" src="https://github.com/user-attachments/assets/4378906a-11b2-4f72-8e66-db4ed049a0e9" />
 
-<img width="769" height="430" alt="Scherm­afbeelding 2026-12-02 om 12 06 55" src="https://github.com/user-attachments/assets/c35f4e96-ee42-454d-ba17-8e3a33abb8d5" />
+<img width="370" height="215" alt="Scherm­afbeelding 2026-12-02 om 12 06 55" src="https://github.com/user-attachments/assets/c35f4e96-ee42-454d-ba17-8e3a33abb8d5" />
 
-<img width="779" height="530" alt="Scherm­afbeelding 2026-12-02 om 12 11 40" src="https://github.com/user-attachments/assets/f60d703e-0356-4918-82a7-31d904ab041d" />
+Hier heb ik uitgevonden hoe het moest.
 
-<img width="1092" height="838" alt="Scherm­afbeelding 2026-12-02 om 12 18 30" src="https://github.com/user-attachments/assets/83e34d03-c051-4826-997e-7e9f333e0fdd" />
+<img width="400" height="250" alt="Scherm­afbeelding 2026-12-02 om 12 11 40" src="https://github.com/user-attachments/assets/f60d703e-0356-4918-82a7-31d904ab041d" />
+
+<img width="250" height="200" alt="Scherm­afbeelding 2026-12-02 om 12 18 30" src="https://github.com/user-attachments/assets/83e34d03-c051-4826-997e-7e9f333e0fdd" />
 
 <img width="207" height="219" alt="Scherm­afbeelding 2026-12-03 om 11 12 06" src="https://github.com/user-attachments/assets/9559dcb1-1eff-4645-a73c-ca597b69853a" />
 
-<img width="704" height="651" alt="Scherm­afbeelding 2026-12-03 om 11 12 10" src="https://github.com/user-attachments/assets/4d7e6909-ad8e-4956-b295-8ebae8cd7aed" />
+<img width="350" height="315" alt="Scherm­afbeelding 2026-12-03 om 11 12 10" src="https://github.com/user-attachments/assets/4d7e6909-ad8e-4956-b295-8ebae8cd7aed" />
 
-<img width="720" height="77" alt="Scherm­afbeelding 2026-12-03 om 11 56 18" src="https://github.com/user-attachments/assets/5e27405c-c585-4bea-ad1c-98a68ec2c483" />
+<img width="350" height="40" alt="Scherm­afbeelding 2026-12-03 om 11 56 18" src="https://github.com/user-attachments/assets/5e27405c-c585-4bea-ad1c-98a68ec2c483" />
 
-<img width="698" height="715" alt="Scherm­afbeelding 2026-12-03 om 12 12 21" src="https://github.com/user-attachments/assets/f681e209-17e4-4b11-ad93-01f50051a09e" />
+<img width="350" height="350" alt="Scherm­afbeelding 2026-12-03 om 12 12 21" src="https://github.com/user-attachments/assets/f681e209-17e4-4b11-ad93-01f50051a09e" />
 
-<img width="1319" height="787" alt="Scherm­afbeelding 2026-12-03 om 13 45 46" src="https://github.com/user-attachments/assets/10bbcd0c-cf5a-4827-80ac-087abb353b03" />
+<img width="700" height="400" alt="Scherm­afbeelding 2026-12-03 om 13 45 46" src="https://github.com/user-attachments/assets/10bbcd0c-cf5a-4827-80ac-087abb353b03" />
 
 <img width="772" height="619" alt="Scherm­afbeelding 2026-12-03 om 13 45 53" src="https://github.com/user-attachments/assets/6e892976-be31-46e6-b115-eaf751107e76" />
 
@@ -419,10 +421,10 @@ In de les hebben we geoefend met een screenreader. De screenreader was zeker las
 
 Hier was ik aan het testen met de screenreader:
 
-<img width="1504" height="848" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
+<img width="750" height="400" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
 
 <h1> 3 dec </h1>
- Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen.
+ Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen. Ik heb de plant springent gemaakt zodat het meer interactief lijkt. 
 
  
  <img width="1284" height="841" alt="Scherm­afbeelding 2026-12-04 om 09 45 00" src="https://github.com/user-attachments/assets/df78cbcc-a2a5-4a55-ad34-3f0026f8cb63" />
