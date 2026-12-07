@@ -439,6 +439,35 @@ Hier was ik aan het testen met de screenreader:
 
  Als feedback had ik gekregen om padding toe te voegen, mijn titel stond te erg tegen de zijkanten aan dus dat ga ik nog veranderen. Ook kan ik nog een beetje dingen gaan toevoegen aan het contact formulier en misschien dus wat meer in de hoogte toevoegen. Voor de rest was het prima en nu moet ik gewoon de popups gaan invullen.
 
+ <h1> 6 dec </h1>
+
+ Ik heb een beetje verschillende dingen uitgeprobeerd voor de popups, ik wilde een game effect hebben dus heb ik neon kleuren gebruikt en dat het een glow geeft, dat vond ik bij de vibe waarvoor ik ging passen dus daarom. Voor light en dark mode heb ik allebei een versie, die voor dark mode vind ik veel beter ik wil de kleuren voor light mode zeker nog gaan aanpassen. Het contrast ertussen is ook niet erg groot. Daarnaast heb ik de popovers ook que text gewoon wat meer aangevuld, ik heb mn favoriete films en games in de html genoteerd. 
+
+ <img width="463" height="656" alt="Scherm­afbeelding 2026-12-06 om 12 04 02" src="https://github.com/user-attachments/assets/25970315-89be-4e10-b132-cf26df8ea0b9" />
+
+ <img width="557" height="519" alt="Scherm­afbeelding 2026-12-06 om 12 31 49" src="https://github.com/user-attachments/assets/0ce5cd24-8c97-44f6-82ab-56336bbde425" />
+
+ <img width="535" height="513" alt="Scherm­afbeelding 2026-12-06 om 13 45 40" src="https://github.com/user-attachments/assets/6e9c1259-6283-4d3d-aedb-f27ad79d4ae4" />
+
+ <img width="525" height="571" alt="Scherm­afbeelding 2026-12-06 om 13 45 47" src="https://github.com/user-attachments/assets/511c137c-4cdd-4dae-b11a-40bb62091c62" />
+
+ <img width="653" height="330" alt="Scherm­afbeelding 2026-12-06 om 13 50 46" src="https://github.com/user-attachments/assets/25b49b89-8fd9-4c12-ae35-2d517b4071a9" />
+
+
+
+
+
+
+<h1> 7 dec </h1>
+
+De bi-weekly die we in de les hebben gemaakt.
+
+<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11 (1)" src="https://github.com/user-attachments/assets/c7023840-749e-481d-a022-ee4d2647ba91" />
+
+<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11" src="https://github.com/user-attachments/assets/08db4652-ca11-4801-8d87-b81f08f359b7" />
+
+
+
 
 
  
