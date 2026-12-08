@@ -470,6 +470,15 @@ Om de site toegankelijk te maken zie je de hoover state, dus iemand die alleen e
 
 <img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 10 05 57" src="https://github.com/user-attachments/assets/61c9e8ef-2748-4be7-9035-0d9a35a6fb06" />
 
+Waar staat WCAG en A11y voor?
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+Ik vind met het toetsenbord lastiger aangezien je allemaal verschillende shortcuts Enzo hebt due je moet weten.
+
+Met welke beperking rekening houden vind je het meest lastig? 
+Slecht zicht. 
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
 
 
 
