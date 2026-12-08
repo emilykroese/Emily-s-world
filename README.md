@@ -480,6 +480,8 @@ Slecht zicht.
 Vind je dat je beperkt wordt in wat je kunt ontwerpen?
 Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
 
+Ik had als feedback gekregen om misschien een meer duidelijk lettertype te gebruiken, die ik nu heb is lastig te zien als je slecht zicht hebt.
+
 
 
 
