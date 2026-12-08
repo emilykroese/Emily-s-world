@@ -427,15 +427,15 @@ Hier was ik aan het testen met de screenreader:
  Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen. Ik heb de plant springent gemaakt zodat het meer interactief lijkt. 
 
  
- <img width="1284" height="841" alt="Scherm­afbeelding 2026-12-04 om 09 45 00" src="https://github.com/user-attachments/assets/df78cbcc-a2a5-4a55-ad34-3f0026f8cb63" />
+ <img width="600" height="420" alt="Scherm­afbeelding 2026-12-04 om 09 45 00" src="https://github.com/user-attachments/assets/df78cbcc-a2a5-4a55-ad34-3f0026f8cb63" />
  
- <img width="1269" height="862" alt="Scherm­afbeelding 2026-12-04 om 10 29 26" src="https://github.com/user-attachments/assets/0732daf1-9af5-4898-b3d0-a3594b598b30" />
+ <img width="600" height="420" alt="Scherm­afbeelding 2026-12-04 om 10 29 26" src="https://github.com/user-attachments/assets/0732daf1-9af5-4898-b3d0-a3594b598b30" />
 
- <img width="1487" height="852" alt="Scherm­afbeelding 2026-12-04 om 10 37 51" src="https://github.com/user-attachments/assets/def2a084-f5ac-44ef-94dd-3419b3509440" />
+ <img width="700" height="400" alt="Scherm­afbeelding 2026-12-04 om 10 37 51" src="https://github.com/user-attachments/assets/def2a084-f5ac-44ef-94dd-3419b3509440" />
 
  Zo heb ik een animatie gemaakt
 
- <img width="1176" height="854" alt="Scherm­afbeelding 2026-12-04 om 11 38 20" src="https://github.com/user-attachments/assets/c81e893b-3763-4f69-850d-9373606f015d" />
+ <img width="550" height="410" alt="Scherm­afbeelding 2026-12-04 om 11 38 20" src="https://github.com/user-attachments/assets/c81e893b-3763-4f69-850d-9373606f015d" />
 
  Als feedback had ik gekregen om padding toe te voegen, mijn titel stond te erg tegen de zijkanten aan dus dat ga ik nog veranderen. Ook kan ik nog een beetje dingen gaan toevoegen aan het contact formulier en misschien dus wat meer in de hoogte toevoegen. Voor de rest was het prima en nu moet ik gewoon de popups gaan invullen.
 
@@ -462,9 +462,9 @@ Hier was ik aan het testen met de screenreader:
 
 De bi-weekly die we in de les hebben gemaakt.
 
-<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11 (1)" src="https://github.com/user-attachments/assets/c7023840-749e-481d-a022-ee4d2647ba91" />
+<img width="500" height="500" alt="WhatsApp Image 2026-12-07 at 12 14 11 (1)" src="https://github.com/user-attachments/assets/c7023840-749e-481d-a022-ee4d2647ba91" />
 
-<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11" src="https://github.com/user-attachments/assets/08db4652-ca11-4801-8d87-b81f08f359b7" />
+<img width="500" height="500" alt="WhatsApp Image 2026-12-07 at 12 14 11" src="https://github.com/user-attachments/assets/08db4652-ca11-4801-8d87-b81f08f359b7" />
 
 Om de site toegankelijk te maken zie je de hoover state, dus iemand die alleen een toetsenbord gebruikt weet op welke vakje hij staat. Er zit een omranding om hetgeen waarop je staat wanneer je alleen het toetsenbord gebruikt, ook glowed hij, het moet namelijk opvallen. Ook wanneer je de screenreader aanzet hebben de verschillende elementen een naam, dus "controller" "tv" etc, dan weet de gebruiker waarop hij staat.
 
@@ -488,7 +488,7 @@ Ik heb het practicum gedaan, het duurde erg lang en was best wel ingewikkeld maa
 
 Linkjes maken voor de nabar
 
-<img width="833" height="560" alt="Scherm­afbeelding 2026-12-08 om 10 46 41" src="https://github.com/user-attachments/assets/fc4f01cb-cf3d-406e-81aa-877eb6dfa70c" />
+<img width="410" height="270" alt="Scherm­afbeelding 2026-12-08 om 10 46 41" src="https://github.com/user-attachments/assets/fc4f01cb-cf3d-406e-81aa-877eb6dfa70c" />
 
 <img width="635" height="252" alt="Scherm­afbeelding 2026-12-08 om 10 46 48" src="https://github.com/user-attachments/assets/b4c3ad54-6e75-4702-a50d-185cddf3558d" />
 
@@ -502,10 +502,10 @@ Ik heb alles in een list gezet zodat een blind persoon wel context heeft over wa
 
 Hier heb ik het practicum afgerond, het is zeker niet perfect maar ik heb mn best gedaan.
 
-<img width="1488" height="730" alt="Scherm­afbeelding 2026-12-08 om 10 37 02" src="https://github.com/user-attachments/assets/7a857d3c-ddcf-442c-8c90-5e5186116f1f" />
+<img width="700" height="370" alt="Scherm­afbeelding 2026-12-08 om 10 37 02" src="https://github.com/user-attachments/assets/7a857d3c-ddcf-442c-8c90-5e5186116f1f" />
 
 
-<img width="1190" height="713" alt="Scherm­afbeelding 2026-12-08 om 10 52 09" src="https://github.com/user-attachments/assets/9c4a4aee-4f76-4f55-9d2b-95ec7256003a" />
+<img width="550" height="350" alt="Scherm­afbeelding 2026-12-08 om 10 52 09" src="https://github.com/user-attachments/assets/9c4a4aee-4f76-4f55-9d2b-95ec7256003a" />
 
 Dit heb ik zelf al toegepast op mijn eigen digital garden
 
@@ -513,16 +513,16 @@ Dit heb ik zelf al toegepast op mijn eigen digital garden
 
 Ik heb voor mijn eigen digital garden de toegankelijkheid gaan testen. Ik heb begonnen met kleurenblind testen. Ik kon alles nog prima zien met de verschillende type kleurenblindheid
 
-<img width="1508" height="864" alt="Scherm­afbeelding 2026-12-08 om 11 03 19" src="https://github.com/user-attachments/assets/ea40fb9a-a52f-448d-9906-01dbd42644d1" />
+<img width="700" height="410" alt="Scherm­afbeelding 2026-12-08 om 11 03 19" src="https://github.com/user-attachments/assets/ea40fb9a-a52f-448d-9906-01dbd42644d1" />
 
-<img width="1344" height="864" alt="Scherm­afbeelding 2026-12-08 om 11 04 55" src="https://github.com/user-attachments/assets/a59afaa0-fc9a-4f65-81a4-6cf17f758f67" 
+<img width="650" height="420" alt="Scherm­afbeelding 2026-12-08 om 11 04 55" src="https://github.com/user-attachments/assets/a59afaa0-fc9a-4f65-81a4-6cf17f758f67"> 
 
- <img width="977" height="729" alt="Scherm­afbeelding 2026-12-08 om 11 03 54" src="https://github.com/user-attachments/assets/3db658a8-675e-4a92-87c5-dfb0b045c35f" />
+ <img width="500" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 03 54" src="https://github.com/user-attachments/assets/3db658a8-675e-4a92-87c5-dfb0b045c35f" />
 
  Sommige dingen zijn wel lastig te lezen dus dat ga ik zeker nog aanpassen, het contrast hier is sowieso te klein.
  <img width="214" height="108" alt="Scherm­afbeelding 2026-12-08 om 11 05 12" src="https://github.com/user-attachments/assets/9feaea78-8710-4fce-8010-efb7c677ac2a" />
 
-<img width="1512" height="982" alt="Scherm­afbeelding 2026-12-08 om 11 05 07" src="https://github.com/user-attachments/assets/a9ed174c-01b3-4994-b8b1-8f33904001bf" />
+<img width="750" height="480" alt="Scherm­afbeelding 2026-12-08 om 11 05 07" src="https://github.com/user-attachments/assets/a9ed174c-01b3-4994-b8b1-8f33904001bf" />
 
 Ook ben ik het contrast gaan checken en ben ik erachter gekomen dat ik zeker nog wat aanpassingen in de kleuren moet gaan maken.<img width="499" height="685" alt="Scherm­afbeelding 2026-12-08 om 11 06 39" src="https://github.com/user-attachments/assets/6b6c010b-3d3b-4aac-bd32-a8b9c7791bf4" />
 
@@ -535,11 +535,11 @@ Maar sommige kleuren hadden wel een hoog genoeg contrast:
 
 <img width="474" height="690" alt="Scherm­afbeelding 2026-12-08 om 11 08 27" src="https://github.com/user-attachments/assets/f715e646-84f9-44aa-9f3b-ed5a9b8b43de" />
 
-<img width="1083" height="695" alt="Scherm­afbeelding 2026-12-08 om 11 09 35" src="https://github.com/user-attachments/assets/c57edcba-13f8-46b9-93ee-c18941f4062e" />
+<img width="500" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 09 35" src="https://github.com/user-attachments/assets/c57edcba-13f8-46b9-93ee-c18941f4062e" />
 
 Om de toegankelijkheid te versterken heb ik deze dingen aangepast:
 
-<img width="1036" height="702" alt="Scherm­afbeelding 2026-12-08 om 12 59 25" src="https://github.com/user-attachments/assets/17a953e1-d326-4f7c-8054-04d857e08f70" />
+<img width="500" height="350" alt="Scherm­afbeelding 2026-12-08 om 12 59 25" src="https://github.com/user-attachments/assets/17a953e1-d326-4f7c-8054-04d857e08f70" />
 
 Een glow/rand toegevoegd zodat je de contactknop beter kunt zien omdat er meer contrast is
 
@@ -549,20 +549,20 @@ Een glow/rand toegevoegd zodat je de contactknop beter kunt zien omdat er meer c
 
 Zo zie je dat je het veel makkelijker kan zien
 
-<img width="1411" height="486" alt="Scherm­afbeelding 2026-12-08 om 13 22 18" src="https://github.com/user-attachments/assets/b7c890bf-c4c4-4df4-abe8-b76b9aff3595" 
+<img width="700" height="260" alt="Scherm­afbeelding 2026-12-08 om 13 22 18" src="https://github.com/user-attachments/assets/b7c890bf-c4c4-4df4-abe8-b76b9aff3595">
 
  Voor dark mode had ik het idee om sterren in de achtergrond toe te voegen
-<img width="1277" height="897" alt="Scherm­afbeelding 2026-12-08 om 17 10 21" src="https://github.com/user-attachments/assets/b24f1597-261d-49f9-846c-be0ec885e308" />
+<img width="650" height="450" alt="Scherm­afbeelding 2026-12-08 om 17 10 21" src="https://github.com/user-attachments/assets/b24f1597-261d-49f9-846c-be0ec885e308" />
 
-<img width="1331" height="749" alt="Scherm­afbeelding 2026-12-08 om 17 18 35" src="https://github.com/user-attachments/assets/36952086-33f6-49c6-bc71-d62dbabe515b" />
+<img width="650" height="370" alt="Scherm­afbeelding 2026-12-08 om 17 18 35" src="https://github.com/user-attachments/assets/36952086-33f6-49c6-bc71-d62dbabe515b" />
 
 Dat heb ik op deze manier gedaan:
 
 <img width="577" height="259" alt="Scherm­afbeelding 2026-12-08 om 17 18 48" src="https://github.com/user-attachments/assets/033a0b10-a425-4551-9a4b-3eed32418c2f" />
 
-<img width="625" height="720" alt="Scherm­afbeelding 2026-12-08 om 17 18 53" src="https://github.com/user-attachments/assets/757ec8a7-6d50-4d2f-bf97-e8c915eebaaa" />
+<img width="310" height="360" alt="Scherm­afbeelding 2026-12-08 om 17 18 53" src="https://github.com/user-attachments/assets/757ec8a7-6d50-4d2f-bf97-e8c915eebaaa" />
 
-<img width="1512" height="856" alt="Scherm­afbeelding 2026-12-08 om 17 20 06" src="https://github.com/user-attachments/assets/79264d3a-bef8-47bd-849a-b1168608151d" />
+<img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 17 20 06" src="https://github.com/user-attachments/assets/79264d3a-bef8-47bd-849a-b1168608151d" />
 
 
 
