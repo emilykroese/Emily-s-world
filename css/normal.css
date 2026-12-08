@@ -1263,3 +1263,101 @@ html:has([value="light-theme"]:checked) .contact-button {
 
 /* game menu achtig ding voor fav game popup*/
 
+
+/*sterretjes ding*/
+/* sterren alleen bij dark mode*/
+.sterretjes {
+    display: none;
+}
+
+html:has([value="dark-theme"]:checked) .sterretjes {
+    display: block;
+}
+
+/* sterren */
+.sterretjes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 6;
+
+}
+
+.sterretjes li {
+    position: fixed;
+    pointer-events: none;
+}
+
+.sterretjes img {
+    width: 40px;
+    animation: twinkel 2s ease-in-out infinite alternate;
+    z-index: 6;
+    filter: drop-shadow(0 0 8px hotpink);
+}
+
+/* postitionering van de sterrwn*/
+.sterretjes li:nth-child(1) {
+    top: 30%;
+    left: 30%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(2) {
+    top: 27%;
+    left: 45%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(3) {
+    top: 15%;
+    left: 15%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(4) {
+    top: 10%;
+    left: 85%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(5) {
+    top: 10%;
+    left: 50%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(6) {
+    top: 20%;
+    left: 60%;
+    z-index: 6;
+}
+
+.sterretjes li:nth-child(7) {
+    top: 60%;
+    left: 5%;
+    z-index: 6;
+}
+
+
+
+/* snelhedid */
+.sterretjes li:nth-child(even) img {
+    animation-duration: 3s;
+}
+
+.sterretjes li:nth-child(odd) img {
+    animation-duration: 1.5s;
+}
+
+/* animatie */
+@keyframes twinkel {
+    0% {
+        opacity: .2;
+        transform: scale(.6) rotate(0deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
