@@ -537,6 +537,36 @@ Maar sommige kleuren hadden wel een hoog genoeg contrast:
 
 <img width="1083" height="695" alt="Scherm­afbeelding 2026-12-08 om 11 09 35" src="https://github.com/user-attachments/assets/c57edcba-13f8-46b9-93ee-c18941f4062e" />
 
+Om de toegankelijkheid te versterken heb ik deze dingen aangepast:
+
+<img width="1036" height="702" alt="Scherm­afbeelding 2026-12-08 om 12 59 25" src="https://github.com/user-attachments/assets/17a953e1-d326-4f7c-8054-04d857e08f70" />
+
+Een glow/rand toegevoegd zodat je de contactknop beter kunt zien omdat er meer contrast is
+
+<img width="155" height="89" alt="Scherm­afbeelding 2026-12-08 om 13 09 13" src="https://github.com/user-attachments/assets/0663f1e3-ba37-495b-999d-2f1f050439d5" />
+
+<img width="151" height="83" alt="Scherm­afbeelding 2026-12-08 om 13 09 17" src="https://github.com/user-attachments/assets/e76105c8-47f6-4e48-8fc3-c8ee009df01d" />
+
+Zo zie je dat je het veel makkelijker kan zien
+
+<img width="1411" height="486" alt="Scherm­afbeelding 2026-12-08 om 13 22 18" src="https://github.com/user-attachments/assets/b7c890bf-c4c4-4df4-abe8-b76b9aff3595" 
+
+ Voor dark mode had ik het idee om sterren in de achtergrond toe te voegen
+<img width="1277" height="897" alt="Scherm­afbeelding 2026-12-08 om 17 10 21" src="https://github.com/user-attachments/assets/b24f1597-261d-49f9-846c-be0ec885e308" />
+
+<img width="1331" height="749" alt="Scherm­afbeelding 2026-12-08 om 17 18 35" src="https://github.com/user-attachments/assets/36952086-33f6-49c6-bc71-d62dbabe515b" />
+
+Dat heb ik op deze manier gedaan:
+
+<img width="577" height="259" alt="Scherm­afbeelding 2026-12-08 om 17 18 48" src="https://github.com/user-attachments/assets/033a0b10-a425-4551-9a4b-3eed32418c2f" />
+
+<img width="625" height="720" alt="Scherm­afbeelding 2026-12-08 om 17 18 53" src="https://github.com/user-attachments/assets/757ec8a7-6d50-4d2f-bf97-e8c915eebaaa" />
+
+<img width="1512" height="856" alt="Scherm­afbeelding 2026-12-08 om 17 20 06" src="https://github.com/user-attachments/assets/79264d3a-bef8-47bd-849a-b1168608151d" />
+
+
+
+
 
 
 
