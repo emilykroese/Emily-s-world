@@ -1017,7 +1017,7 @@ html:has(#buiten:popover-open)::before {
 
   .popcorn {
     left: 6em;
-    top: 35vh;
+    top: 32vh;
     width: 10em;
   }
 
@@ -1029,21 +1029,26 @@ html:has(#buiten:popover-open)::before {
 
   .tv {
     right: 6em;
-    top: 27vh;
+    top: 24vh;
     width: 23em;
   }
 
   .raam {
-    right: -8em;
+    right: -5em;
     top: 13vh;
-    width: 20em;
+    width: 23em;
   }
 
     .kat {
     left: calc(50% - -10em);
-    top: 60vh;
+    top: 56vh;
     width: 8em;
     z-index: 4;
+}
+
+.plant{
+
+  left: 2em;
 }
 }
 
