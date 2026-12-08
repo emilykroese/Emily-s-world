@@ -470,6 +470,80 @@ Om de site toegankelijk te maken zie je de hoover state, dus iemand die alleen e
 
 <img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 10 05 57" src="https://github.com/user-attachments/assets/61c9e8ef-2748-4be7-9035-0d9a35a6fb06" />
 
+Waar staat WCAG en A11y voor?
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+Ik vind met het toetsenbord lastiger aangezien je allemaal verschillende shortcuts Enzo hebt due je moet weten.
+
+Met welke beperking rekening houden vind je het meest lastig? 
+Slecht zicht. 
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
+
+Ik had als feedback gekregen om misschien een meer duidelijk lettertype te gebruiken, die ik nu heb is lastig te zien als je slecht zicht hebt.
+
+<h1> 8 dec </h1>
+
+Ik heb het practicum gedaan, het duurde erg lang en was best wel ingewikkeld maar het is me een soort van gelukt. Er zat zeker wel nuttige info in die ik voor mijn eigen digital garden heb kunnen gebruiken.
+
+Linkjes maken voor de nabar
+
+<img width="833" height="560" alt="Scherm­afbeelding 2026-12-08 om 10 46 41" src="https://github.com/user-attachments/assets/fc4f01cb-cf3d-406e-81aa-877eb6dfa70c" />
+
+<img width="635" height="252" alt="Scherm­afbeelding 2026-12-08 om 10 46 48" src="https://github.com/user-attachments/assets/b4c3ad54-6e75-4702-a50d-185cddf3558d" />
+
+Ik heb alles in een list gezet zodat een blind persoon wel context heeft over wat hij moet invullen in bepaalde balkjes. + de labels erbij
+
+<img width="559" height="279" alt="Scherm­afbeelding 2026-12-08 om 10 47 00" src="https://github.com/user-attachments/assets/15af53cf-9495-4600-a7fc-cc946760c250" />
+
+
+
+<img width="459" height="414" alt="Scherm­afbeelding 2026-12-08 om 10 48 42" src="https://github.com/user-attachments/assets/ff161de5-49f6-4b33-b464-16e4001683c6" />
+
+Hier heb ik het practicum afgerond, het is zeker niet perfect maar ik heb mn best gedaan.
+
+<img width="1488" height="730" alt="Scherm­afbeelding 2026-12-08 om 10 37 02" src="https://github.com/user-attachments/assets/7a857d3c-ddcf-442c-8c90-5e5186116f1f" />
+
+
+<img width="1190" height="713" alt="Scherm­afbeelding 2026-12-08 om 10 52 09" src="https://github.com/user-attachments/assets/9c4a4aee-4f76-4f55-9d2b-95ec7256003a" />
+
+Dit heb ik zelf al toegepast op mijn eigen digital garden
+
+<img width="736" height="316" alt="Scherm­afbeelding 2026-12-08 om 10 53 05" src="https://github.com/user-attachments/assets/47e8819c-2259-4de6-a4e9-42013e95b777" />
+
+Ik heb voor mijn eigen digital garden de toegankelijkheid gaan testen. Ik heb begonnen met kleurenblind testen. Ik kon alles nog prima zien met de verschillende type kleurenblindheid
+
+<img width="1508" height="864" alt="Scherm­afbeelding 2026-12-08 om 11 03 19" src="https://github.com/user-attachments/assets/ea40fb9a-a52f-448d-9906-01dbd42644d1" />
+
+<img width="1344" height="864" alt="Scherm­afbeelding 2026-12-08 om 11 04 55" src="https://github.com/user-attachments/assets/a59afaa0-fc9a-4f65-81a4-6cf17f758f67" 
+
+ <img width="977" height="729" alt="Scherm­afbeelding 2026-12-08 om 11 03 54" src="https://github.com/user-attachments/assets/3db658a8-675e-4a92-87c5-dfb0b045c35f" />
+
+ Sommige dingen zijn wel lastig te lezen dus dat ga ik zeker nog aanpassen, het contrast hier is sowieso te klein.
+ <img width="214" height="108" alt="Scherm­afbeelding 2026-12-08 om 11 05 12" src="https://github.com/user-attachments/assets/9feaea78-8710-4fce-8010-efb7c677ac2a" />
+
+<img width="1512" height="982" alt="Scherm­afbeelding 2026-12-08 om 11 05 07" src="https://github.com/user-attachments/assets/a9ed174c-01b3-4994-b8b1-8f33904001bf" />
+
+Ook ben ik het contrast gaan checken en ben ik erachter gekomen dat ik zeker nog wat aanpassingen in de kleuren moet gaan maken.<img width="499" height="685" alt="Scherm­afbeelding 2026-12-08 om 11 06 39" src="https://github.com/user-attachments/assets/6b6c010b-3d3b-4aac-bd32-a8b9c7791bf4" />
+
+<img width="486" height="685" alt="Scherm­afbeelding 2026-12-08 om 11 08 39" src="https://github.com/user-attachments/assets/51040df6-e42a-499b-b130-c89ad861af32" />
+
+<img width="1122" height="671" alt="Scherm­afbeelding 2026-12-08 om 11 09 12" src="https://github.com/user-attachments/assets/dd993c4b-bd78-4594-bb4c-357117b98cef" />
+
+
+Maar sommige kleuren hadden wel een hoog genoeg contrast:
+
+<img width="474" height="690" alt="Scherm­afbeelding 2026-12-08 om 11 08 27" src="https://github.com/user-attachments/assets/f715e646-84f9-44aa-9f3b-ed5a9b8b43de" />
+
+<img width="1083" height="695" alt="Scherm­afbeelding 2026-12-08 om 11 09 35" src="https://github.com/user-attachments/assets/c57edcba-13f8-46b9-93ee-c18941f4062e" />
+
+
+
+
+
+
+
+
 
 
 
