@@ -40,10 +40,10 @@ html {
   color-scheme: light dark;
  --achtergrond: light-dark(rgb(38, 75, 107), rgb(70, 47, 120));
  --bureau: light-dark(rgb(130, 77, 33), rgb(42, 22, 6));
- --achterwand: light-dark(rgb(182, 249, 220), rgb(98, 153, 169));
- --zijmuur: light-dark(rgb(9, 206, 206), rgb(45, 72, 80));
+ --achterwand: light-dark(rgb(182, 249, 220), rgb(48, 89, 101));
+ --zijmuur: light-dark(rgb(9, 206, 206), rgb(31, 49, 55));
  --lijn: light-dark(rgb(0, 102, 102), rgb(28, 45, 50));
- --contactbutton: light-dark(rgb(108, 210, 210), rgb(29, 42, 99));
+ --contactbutton: light-dark(rgb(255, 140, 197), rgb(29, 42, 99));
  --contactachtergrond: light-dark(rgb(0, 220, 190), rgb(129, 71, 118));
  --contactvlak: light-dark(rgb(123, 68, 242), rgb(62, 42, 79));
 
@@ -1175,6 +1175,8 @@ textarea:valid:focus {
     left: 1em;
     top: 10em;
     font-family:"Pixelify";
+    
+   
 }
 
 /* checkbox verbergen */
@@ -1239,11 +1241,24 @@ textarea:valid:focus {
 :root:has(input[value="dark-theme"]:checked) .contact-popup {
     background: var(--contactachtergrond);
     color: white;
+    
 }
 
 :root:has(input[value="dark-theme"]:checked) .contact-popup fieldset {
     background: var(--contactvlak);
+    
 }
+
+/* een gloei bij light en dark mode zodat het beter te zien is*/
+
+html:has([value="dark-theme"]:checked) .contact-button {
+    box-shadow: 0 0 10px hotpink, 0 0 20px hotpink;
+}
+
+html:has([value="light-theme"]:checked) .contact-button {
+    box-shadow: 0 0 10px rgb(40, 0, 63), 0 0 20px rgb(40, 0, 63);
+}
+
 
 
 /* game menu achtig ding voor fav game popup*/
