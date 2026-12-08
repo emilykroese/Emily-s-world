@@ -466,6 +466,10 @@ De bi-weekly die we in de les hebben gemaakt.
 
 <img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11" src="https://github.com/user-attachments/assets/08db4652-ca11-4801-8d87-b81f08f359b7" />
 
+Om de site toegankelijk te maken zie je de hoover state, dus iemand die alleen een toetsenbord gebruikt weet op welke vakje hij staat. Er zit een omranding om hetgeen waarop je staat wanneer je alleen het toetsenbord gebruikt, ook glowed hij, het moet namelijk opvallen. Ook wanneer je de screenreader aanzet hebben de verschillende elementen een naam, dus "controller" "tv" etc, dan weet de gebruiker waarop hij staat.
+
+<img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 10 05 57" src="https://github.com/user-attachments/assets/61c9e8ef-2748-4be7-9035-0d9a35a6fb06" />
+
 
 
 
