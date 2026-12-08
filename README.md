@@ -522,18 +522,18 @@ Ik heb voor mijn eigen digital garden de toegankelijkheid gaan testen. Ik heb be
  Sommige dingen zijn wel lastig te lezen dus dat ga ik zeker nog aanpassen, het contrast hier is sowieso te klein.
  <img width="214" height="108" alt="Scherm­afbeelding 2026-12-08 om 11 05 12" src="https://github.com/user-attachments/assets/9feaea78-8710-4fce-8010-efb7c677ac2a" />
 
-<img width="750" height="480" alt="Scherm­afbeelding 2026-12-08 om 11 05 07" src="https://github.com/user-attachments/assets/a9ed174c-01b3-4994-b8b1-8f33904001bf" />
+<img width="375" height="210" alt="Scherm­afbeelding 2026-12-08 om 11 05 07" src="https://github.com/user-attachments/assets/a9ed174c-01b3-4994-b8b1-8f33904001bf" />
 
-Ook ben ik het contrast gaan checken en ben ik erachter gekomen dat ik zeker nog wat aanpassingen in de kleuren moet gaan maken.<img width="499" height="685" alt="Scherm­afbeelding 2026-12-08 om 11 06 39" src="https://github.com/user-attachments/assets/6b6c010b-3d3b-4aac-bd32-a8b9c7791bf4" />
+Ook ben ik het contrast gaan checken en ben ik erachter gekomen dat ik zeker nog wat aanpassingen in de kleuren moet gaan maken.<img width="250" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 06 39" src="https://github.com/user-attachments/assets/6b6c010b-3d3b-4aac-bd32-a8b9c7791bf4" />
 
-<img width="486" height="685" alt="Scherm­afbeelding 2026-12-08 om 11 08 39" src="https://github.com/user-attachments/assets/51040df6-e42a-499b-b130-c89ad861af32" />
+<img width="250" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 08 39" src="https://github.com/user-attachments/assets/51040df6-e42a-499b-b130-c89ad861af32" />
 
-<img width="1122" height="671" alt="Scherm­afbeelding 2026-12-08 om 11 09 12" src="https://github.com/user-attachments/assets/dd993c4b-bd78-4594-bb4c-357117b98cef" />
+<img width="550" height="420" alt="Scherm­afbeelding 2026-12-08 om 11 09 12" src="https://github.com/user-attachments/assets/dd993c4b-bd78-4594-bb4c-357117b98cef" />
 
 
 Maar sommige kleuren hadden wel een hoog genoeg contrast:
 
-<img width="474" height="690" alt="Scherm­afbeelding 2026-12-08 om 11 08 27" src="https://github.com/user-attachments/assets/f715e646-84f9-44aa-9f3b-ed5a9b8b43de" />
+<img width="240" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 08 27" src="https://github.com/user-attachments/assets/f715e646-84f9-44aa-9f3b-ed5a9b8b43de" />
 
 <img width="500" height="350" alt="Scherm­afbeelding 2026-12-08 om 11 09 35" src="https://github.com/user-attachments/assets/c57edcba-13f8-46b9-93ee-c18941f4062e" />
 
