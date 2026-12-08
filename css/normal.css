@@ -1023,32 +1023,32 @@ html:has(#buiten:popover-open)::before {
 
   .noodles {
     right: -3em;
-    top: 44vh;
+    top: 42vh;
     width: 13em;
   }
 
   .tv {
     right: 6em;
-    top: 24vh;
+    top: 21vh;
     width: 23em;
   }
 
   .raam {
     right: -5em;
-    top: 13vh;
+    top: 8vh;
     width: 23em;
   }
 
     .kat {
     left: calc(50% - -10em);
-    top: 56vh;
+    top: 54vh;
     width: 8em;
     z-index: 4;
 }
 
 .plant{
 
-  left: 2em;
+  left: 1em;
 }
 }
 
