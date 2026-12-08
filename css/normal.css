@@ -61,9 +61,18 @@ html:has( [value="dark-theme"]:checked ) {
   color-scheme:dark;
 }
 
+/*
 
+.knop-light{
+  position: absolute;
+  left: 1em;
+}
+.knop-dark{
+  position: absolute;
+  left: 1em;
+}
 
-
+*/
 
 /**************************
 * MARK: Algemene Styling
@@ -89,6 +98,7 @@ body {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+
 
   
 
