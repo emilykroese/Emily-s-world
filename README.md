@@ -395,23 +395,25 @@ Ik heb een popover gemaakt voor wanneer je op de objecten klikt, dus als je op d
 Ook heb ik een contactformulier gemaakt. Ik heb het voor light en dark modus gemaakt zodat het thema wel erin blijft zitten en ik heb hier ook weer de pixel font gebruikt. Het contactformulier heeft lang geduurd om te maken, was best wel ingewikkeld maar is uiteindelijk een soort van gelukt. Het heeft de objecten wel een beetje van plek laten veranderen, geen idee waarom maar dat fix ik later wel. Het contactformulier heb ik een knop gemaakt want ik wilde hem niet gewoon zo in de kamer hebben, dit moest ik wel even uitzoeken hoe het moest maar het is een soort van gelukt, het was eigenlijk hetzelfde een beetje hoe ik de andere knoppen gemaakt had.
 In de les hebben we geoefend met een screenreader. De screenreader was zeker lastig te gebruiken maar na even oefenen is het wel wat beter te begrijpen.
 
-<img width="604" height="375" alt="Scherm­afbeelding 2026-12-02 om 12 06 45" src="https://github.com/user-attachments/assets/4378906a-11b2-4f72-8e66-db4ed049a0e9" />
+<img width="300" height="200" alt="Scherm­afbeelding 2026-12-02 om 12 06 45" src="https://github.com/user-attachments/assets/4378906a-11b2-4f72-8e66-db4ed049a0e9" />
 
-<img width="769" height="430" alt="Scherm­afbeelding 2026-12-02 om 12 06 55" src="https://github.com/user-attachments/assets/c35f4e96-ee42-454d-ba17-8e3a33abb8d5" />
+<img width="370" height="215" alt="Scherm­afbeelding 2026-12-02 om 12 06 55" src="https://github.com/user-attachments/assets/c35f4e96-ee42-454d-ba17-8e3a33abb8d5" />
 
-<img width="779" height="530" alt="Scherm­afbeelding 2026-12-02 om 12 11 40" src="https://github.com/user-attachments/assets/f60d703e-0356-4918-82a7-31d904ab041d" />
+Hier heb ik uitgevonden hoe het moest.
 
-<img width="1092" height="838" alt="Scherm­afbeelding 2026-12-02 om 12 18 30" src="https://github.com/user-attachments/assets/83e34d03-c051-4826-997e-7e9f333e0fdd" />
+<img width="400" height="250" alt="Scherm­afbeelding 2026-12-02 om 12 11 40" src="https://github.com/user-attachments/assets/f60d703e-0356-4918-82a7-31d904ab041d" />
+
+<img width="250" height="200" alt="Scherm­afbeelding 2026-12-02 om 12 18 30" src="https://github.com/user-attachments/assets/83e34d03-c051-4826-997e-7e9f333e0fdd" />
 
 <img width="207" height="219" alt="Scherm­afbeelding 2026-12-03 om 11 12 06" src="https://github.com/user-attachments/assets/9559dcb1-1eff-4645-a73c-ca597b69853a" />
 
-<img width="704" height="651" alt="Scherm­afbeelding 2026-12-03 om 11 12 10" src="https://github.com/user-attachments/assets/4d7e6909-ad8e-4956-b295-8ebae8cd7aed" />
+<img width="350" height="315" alt="Scherm­afbeelding 2026-12-03 om 11 12 10" src="https://github.com/user-attachments/assets/4d7e6909-ad8e-4956-b295-8ebae8cd7aed" />
 
-<img width="720" height="77" alt="Scherm­afbeelding 2026-12-03 om 11 56 18" src="https://github.com/user-attachments/assets/5e27405c-c585-4bea-ad1c-98a68ec2c483" />
+<img width="350" height="40" alt="Scherm­afbeelding 2026-12-03 om 11 56 18" src="https://github.com/user-attachments/assets/5e27405c-c585-4bea-ad1c-98a68ec2c483" />
 
-<img width="698" height="715" alt="Scherm­afbeelding 2026-12-03 om 12 12 21" src="https://github.com/user-attachments/assets/f681e209-17e4-4b11-ad93-01f50051a09e" />
+<img width="350" height="350" alt="Scherm­afbeelding 2026-12-03 om 12 12 21" src="https://github.com/user-attachments/assets/f681e209-17e4-4b11-ad93-01f50051a09e" />
 
-<img width="1319" height="787" alt="Scherm­afbeelding 2026-12-03 om 13 45 46" src="https://github.com/user-attachments/assets/10bbcd0c-cf5a-4827-80ac-087abb353b03" />
+<img width="700" height="400" alt="Scherm­afbeelding 2026-12-03 om 13 45 46" src="https://github.com/user-attachments/assets/10bbcd0c-cf5a-4827-80ac-087abb353b03" />
 
 <img width="772" height="619" alt="Scherm­afbeelding 2026-12-03 om 13 45 53" src="https://github.com/user-attachments/assets/6e892976-be31-46e6-b115-eaf751107e76" />
 
@@ -419,10 +421,10 @@ In de les hebben we geoefend met een screenreader. De screenreader was zeker las
 
 Hier was ik aan het testen met de screenreader:
 
-<img width="1504" height="848" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
+<img width="750" height="400" alt="Scherm­afbeelding 2026-12-03 om 20 45 14" src="https://github.com/user-attachments/assets/348c2a65-5eb7-466a-a098-2c467a73408d" />
 
 <h1> 3 dec </h1>
- Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen.
+ Ik ging nog een plantje maken om toe te voegen aan mijn digital garden, het leek me leuk om een bewegend plantje te plaatsen. Hier heb ik ook voor light en dark modus een verschillende versie gemaakt. Mn digital garden was best wel leeg in de hoogte dus ik heb een hoog plantje gemaakt om de ruimte een beetje op te vullen. Ik heb de plant springent gemaakt zodat het meer interactief lijkt. 
 
  
  <img width="1284" height="841" alt="Scherm­afbeelding 2026-12-04 om 09 45 00" src="https://github.com/user-attachments/assets/df78cbcc-a2a5-4a55-ad34-3f0026f8cb63" />
@@ -436,6 +438,39 @@ Hier was ik aan het testen met de screenreader:
  <img width="1176" height="854" alt="Scherm­afbeelding 2026-12-04 om 11 38 20" src="https://github.com/user-attachments/assets/c81e893b-3763-4f69-850d-9373606f015d" />
 
  Als feedback had ik gekregen om padding toe te voegen, mijn titel stond te erg tegen de zijkanten aan dus dat ga ik nog veranderen. Ook kan ik nog een beetje dingen gaan toevoegen aan het contact formulier en misschien dus wat meer in de hoogte toevoegen. Voor de rest was het prima en nu moet ik gewoon de popups gaan invullen.
+
+ <h1> 6 dec </h1>
+
+ Ik heb een beetje verschillende dingen uitgeprobeerd voor de popups, ik wilde een game effect hebben dus heb ik neon kleuren gebruikt en dat het een glow geeft, dat vond ik bij de vibe waarvoor ik ging passen dus daarom. Voor light en dark mode heb ik allebei een versie, die voor dark mode vind ik veel beter ik wil de kleuren voor light mode zeker nog gaan aanpassen. Het contrast ertussen is ook niet erg groot. Daarnaast heb ik de popovers ook que text gewoon wat meer aangevuld, ik heb mn favoriete films en games in de html genoteerd. 
+
+ <img width="463" height="656" alt="Scherm­afbeelding 2026-12-06 om 12 04 02" src="https://github.com/user-attachments/assets/25970315-89be-4e10-b132-cf26df8ea0b9" />
+
+ <img width="557" height="519" alt="Scherm­afbeelding 2026-12-06 om 12 31 49" src="https://github.com/user-attachments/assets/0ce5cd24-8c97-44f6-82ab-56336bbde425" />
+
+ <img width="535" height="513" alt="Scherm­afbeelding 2026-12-06 om 13 45 40" src="https://github.com/user-attachments/assets/6e9c1259-6283-4d3d-aedb-f27ad79d4ae4" />
+
+ <img width="525" height="571" alt="Scherm­afbeelding 2026-12-06 om 13 45 47" src="https://github.com/user-attachments/assets/511c137c-4cdd-4dae-b11a-40bb62091c62" />
+
+ <img width="653" height="330" alt="Scherm­afbeelding 2026-12-06 om 13 50 46" src="https://github.com/user-attachments/assets/25b49b89-8fd9-4c12-ae35-2d517b4071a9" />
+
+
+
+
+
+
+<h1> 7 dec </h1>
+
+De bi-weekly die we in de les hebben gemaakt.
+
+<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11 (1)" src="https://github.com/user-attachments/assets/c7023840-749e-481d-a022-ee4d2647ba91" />
+
+<img width="2048" height="1536" alt="WhatsApp Image 2026-12-07 at 12 14 11" src="https://github.com/user-attachments/assets/08db4652-ca11-4801-8d87-b81f08f359b7" />
+
+Om de site toegankelijk te maken zie je de hoover state, dus iemand die alleen een toetsenbord gebruikt weet op welke vakje hij staat. Er zit een omranding om hetgeen waarop je staat wanneer je alleen het toetsenbord gebruikt, ook glowed hij, het moet namelijk opvallen. Ook wanneer je de screenreader aanzet hebben de verschillende elementen een naam, dus "controller" "tv" etc, dan weet de gebruiker waarop hij staat.
+
+<img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 10 05 57" src="https://github.com/user-attachments/assets/61c9e8ef-2748-4be7-9035-0d9a35a6fb06" />
+
+
 
 
 
