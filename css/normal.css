@@ -45,7 +45,7 @@ html {
  --lijn: light-dark(rgb(0, 102, 102), rgb(28, 45, 50));
  --contactbutton: light-dark(rgb(255, 140, 197), rgb(29, 42, 99));
  --contactachtergrond: light-dark(rgb(0, 220, 190), rgb(129, 71, 118));
- --contactvlak: light-dark(rgb(123, 68, 242), rgb(62, 42, 79));
+ --contactvlak: light-dark(rgb(173, 139, 245), rgb(62, 42, 79));
  --glow: light-dark(rgb(95, 0, 155), rgb(255, 105, 180));
  --hoovercolor:light-dark(rgb(255, 247, 19), rgb(255, 0, 255));
  --submitknop:light-dark(rgb(40, 0, 92), rgb(255, 105, 180));
@@ -869,6 +869,22 @@ html:has(#buiten:popover-open)::before {
 /* Telefoon */
 @media screen and (max-width: 500px) {
 
+  .contact-button {
+        left: 50%;
+        top: 16em;
+        transform: translateX(-50%);
+        font-size: .85em;
+        padding: .7em 1.2em;
+    }
+
+    .dark-light{
+              left: 50%;
+        top: 9em;
+        transform: translateX(-50%);
+        font-size: .85em;
+        padding: .7em 1.2em;
+    }
+
   
 
   .headphones {
@@ -929,7 +945,9 @@ html:has(#buiten:popover-open)::before {
   padding: 10px 20px;
   display: block;
   box-shadow: 0 0 10px var(--submitknop), 0 0 20px var(--submitknop);
-cursor: pointer;
+  cursor: pointer;
+  font-family: "pixelify";
+  font-size: medium;
 }
 
 html:has([value="dark-theme"]:checked) .submit {
@@ -1244,5 +1262,9 @@ html:has([value="dark-theme"]:checked) .sterretjes {
   padding-left: 5em;
   gap: 1em;
   z-index: 10;
+  cursor: pointer;
+}
+
+button{
   cursor: pointer;
 }
