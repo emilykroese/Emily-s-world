@@ -102,8 +102,6 @@ body {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  overflow-y: hidden;
-  scroll-behavior: none;
 
 
   /*achtergrond digital garden*/
@@ -372,6 +370,7 @@ html:has([value="dark-theme"]:checked) .pet img {
     top: -4vh;
     left:calc(50% - 50em);
     z-index: 3;
+    
 }
 
 /* light mode */
@@ -1053,10 +1052,11 @@ textarea:valid:focus {
     border-radius: 2em;
     cursor: pointer;
     position:absolute;
-    left: 1em;
+    left: 5em;
     top: 10em;
     font-family:"Pixelify";
-    
+    z-index: 9;
+   
    
 }
 
@@ -1239,3 +1239,10 @@ html:has([value="dark-theme"]:checked) .sterretjes {
     }
 }
 
+.dark-light{
+  display:flex;
+  padding-left: 5em;
+  gap: 1em;
+  z-index: 10;
+  cursor: pointer;
+}

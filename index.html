@@ -17,15 +17,15 @@
 <body>
   <header>
     <h1>Digital garden van Emilyyyyysworld!</h1>
-    <label class="knop-light">
-      <input type="radio" name="theme" value="light-theme">
-      licht
-    </label>
-    <label class="knop-dark">
-      <input type="radio" name="theme" value="dark-theme" class="knop-dark">
-      donker
-    </label>
-    <nav>
+    <nav class="dark-light">
+      <label class="knop-light">
+        <input type="radio" name="theme" value="light-theme">
+        licht
+      </label>
+      <label class="knop-dark">
+        <input type="radio" name="theme" value="dark-theme" class="knop-dark">
+        donker
+      </label>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="https://github.com/account/repo">Learning Log</a></li>
@@ -151,12 +151,12 @@
           <div id="televisie" popover>
             <h2>FILMS</h2>
             <h3> mijn favoriet films</h3>
-            <p>28 days later</p>
-            <p>30 days of night</p>
-            <p>get out</p>
-            <p>it follows</p>
-            <p>obsession</p>
-            <p> the ritual</p>
+            <p lang="en">28 days later</p>
+            <p lang="en">30 days of night</p>
+            <p lang="en">get out</p>
+            <p lang="en">it follows</p>
+            <p lang="en">obsession</p>
+            <p lang="en"> the ritual</p>
             <button popovertarget="televisie" popovertargetaction="hide">
               close
             </button>
@@ -225,7 +225,7 @@
 
           <form action="https://api.web3forms.com/submit" method="POST">
             <fieldset>
-              <legend>♥ Jouw berichtje ♥</legend>
+              <legend> Jouw berichtje </legend>
               <label>
                 Naam
                 <input type="text" name="naam" required>
