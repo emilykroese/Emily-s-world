@@ -369,7 +369,11 @@ Wanneer je over de kat hoovert springt de kat op en neer en komt er een tekstbal
 <img width="351" height="404" alt="Scherm­afbeelding 2026-11-29 om 14 23 00" src="https://github.com/user-attachments/assets/82ef6fe6-986d-4fa3-9218-510a309a7e97" />
 
 Retrospect:
+
+
 Mn metafoor: 
+
+
 <img width="450" height="500" alt="WhatsApp Image 2026-12-10 at 13 58 18" src="https://github.com/user-attachments/assets/04e6b25c-2e3a-46a0-a3fe-431dc5949e62" />
 
 <img width="275" height="500" alt="WhatsApp Image 2026-12-10 at 13 58 32" src="https://github.com/user-attachments/assets/8d2553fb-6baa-4f6f-bada-7f00914d9b76" />
