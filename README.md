@@ -582,6 +582,8 @@ Dat heb ik op deze manier gedaan:
 
 <img width="1056" height="602" alt="Scherm­afbeelding 2026-12-09 om 10 34 21" src="https://github.com/user-attachments/assets/ddf5db28-7f2c-46d8-a86b-16a73d5e1c96" />
 
+Ik heb de verstuurknop duidelijker gemaakt door hem groter te maken en door een glow shadow eronder toe te voegen. Ook heb ik gecodeerd dat het tweede afvinklijstje niet geselecteerd is aangezien dat een darkpattern is.
+
 <img width="1512" height="982" alt="Scherm­afbeelding 2026-12-09 om 10 35 46" src="https://github.com/user-attachments/assets/571d8fe4-2f25-41e4-807b-fd097963d97d" />
 
 Ik heb hier de paarste kleur lichter gemaakt zodat de zwarte tekst beter te lezen is
