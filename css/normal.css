@@ -900,7 +900,7 @@ html:has(#buiten:popover-open)::before {
   }
 
   .popcorn {
-    left: 6em;
+    left: 3em;
     top: 32vh;
     width: 10em;
   }
