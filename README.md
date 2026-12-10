@@ -578,6 +578,22 @@ Dat heb ik op deze manier gedaan:
 <img width="750" height="420" alt="Scherm­afbeelding 2026-12-08 om 17 20 06" src="https://github.com/user-attachments/assets/79264d3a-bef8-47bd-849a-b1168608151d" />
 
 
+<h1> 9 dec </h1>
+
+<img width="1056" height="602" alt="Scherm­afbeelding 2026-12-09 om 10 34 21" src="https://github.com/user-attachments/assets/ddf5db28-7f2c-46d8-a86b-16a73d5e1c96" />
+
+<img width="1512" height="982" alt="Scherm­afbeelding 2026-12-09 om 10 35 46" src="https://github.com/user-attachments/assets/571d8fe4-2f25-41e4-807b-fd097963d97d" />
+
+Ik heb hier de paarste kleur lichter gemaakt zodat de zwarte tekst beter te lezen is
+
+<img width="618" height="667" alt="Scherm­afbeelding 2026-12-09 om 17 48 01" src="https://github.com/user-attachments/assets/89a51629-21ba-45bd-8b3d-f92422d00270" />
+
+Voor de affordance voor de knoppen heb ik dit ook nog gebruikt. dan snap de gebruiker dat je erop kunt klikken
+
+<img width="203" height="86" alt="Scherm­afbeelding 2026-12-09 om 17 53 31" src="https://github.com/user-attachments/assets/61354b16-27cc-4957-8a52-28e069678683" />
+
+
+
 
 
 
