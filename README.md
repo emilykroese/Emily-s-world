@@ -600,11 +600,13 @@ Voor de affordance voor de knoppen heb ik dit ook nog gebruikt. dan snap de gebr
 
 <img width="203" height="86" alt="Scherm­afbeelding 2026-12-09 om 17 53 31" src="https://github.com/user-attachments/assets/61354b16-27cc-4957-8a52-28e069678683" />
 
+<h1> ma 14 dec </h1>
 
+Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
+Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 
-
-
-
+ik zou lettersoorten gebruiken, omdat je zo 
 
 
 
