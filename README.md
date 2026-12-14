@@ -118,6 +118,12 @@ Hier ging ik met de kleuren experimenteren en hoe ik dark en light mode er versc
 
 <h1> 18 nov </h1>
 
+<img width="837" height="386" alt="Scherm­afbeelding 2026-12-14 om 14 12 31" src="https://github.com/user-attachments/assets/1b894f82-3afd-45f0-b10d-f9d9630c8c07" />
+
+
+<img width="455" height="645" alt="Scherm­afbeelding 2026-12-14 om 14 12 04" src="https://github.com/user-attachments/assets/1cb044aa-9eaa-42b0-bb35-cca8495e1d50" />
+
+
 Ik heb vandaag de extra lessen gevold. Ze hebben me erg geholpen met het begrijpen van de radiale en lineair gradiants en kleuren. Ik weet nu hoe ik bijvoorbeeld lijnen kan toevoegen, fades maken. Ook heb ik geleerd hoe ik lijnen kan draaien, met de degrees die ik kan toevoegen. Ik snap echter niet alles 100% maar de basis begrijp ik wel een beetje. Dit kan ik dus nu in mijn digital garden gaan toepassen.
 
 Hier gingen we eerst experimenteren met hoe je kleuren kunt opschrijven in de css. Er zijn hier veel verschillende manieren voor.
