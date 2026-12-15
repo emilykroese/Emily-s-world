@@ -600,6 +600,15 @@ Voor de affordance voor de knoppen heb ik dit ook nog gebruikt. dan snap de gebr
 
 <img width="203" height="86" alt="Scherm­afbeelding 2026-12-09 om 17 53 31" src="https://github.com/user-attachments/assets/61354b16-27cc-4957-8a52-28e069678683" />
 
+<img width="1324" height="2047" alt="WhatsApp Image 2026-12-15 at 15 01 13" src="https://github.com/user-attachments/assets/d80b89a9-0579-4c64-ba26-1983fbc6228a" />
+
+<img width="1783" height="1947" alt="WhatsApp Image 2026-12-15 at 15 01 36" src="https://github.com/user-attachments/assets/0ce02703-547e-4ce2-9039-92d4b6a8b8a9" />
+
+<img width="1393" height="2048" alt="WhatsApp Image 2026-12-15 at 15 02 04" src="https://github.com/user-attachments/assets/fecba3a9-4e92-4864-8d2c-ad8d047ece6b" />
+
+
+
+
 <h1> ma 14 dec </h1>
 
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
@@ -607,6 +616,13 @@ Wat is jouw ideale regellengte (measure)? Leg uit waarom.
 Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 
 ik zou lettersoorten gebruiken, omdat je zo 
+
+Ik heb voor het lied let it happen gekozen omdat ik dit lied vind passen bij mijn sfeerwoorden, chill, vertrouwt, verbonden, relax, slaperig.
+
+Ik heb schetsen gemaakt van hoe ik de lyrics voor kan gaan geven op mijn site
+
+<img width="1423" height="2048" alt="WhatsApp Image 2026-12-15 at 15 06 46" src="https://github.com/user-attachments/assets/fc7e2d31-8ae0-4a33-81ea-417b15b755e3" />
+
 
 
 
