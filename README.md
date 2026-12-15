@@ -623,7 +623,11 @@ Ik heb schetsen gemaakt van hoe ik de lyrics voor kan gaan geven op mijn site
 
 <img width="1423" height="2048" alt="WhatsApp Image 2026-12-15 at 15 06 46" src="https://github.com/user-attachments/assets/fc7e2d31-8ae0-4a33-81ea-417b15b755e3" />
 
-<img width="1423" height="2048" alt="WhatsApp Image 2026-12-15 at 15 06 46" src="https://github.com/user-attachments/assets/56553b8c-f9c7-45e0-bdce-004f8522fb1f" />
+<img width="1507" height="2048" alt="WhatsApp Image 2026-12-15 at 15 28 04" src="https://github.com/user-attachments/assets/0faa47b2-67fc-42ef-8936-1bc5459d0929" />
+
+<img width="1411" height="2047" alt="WhatsApp Image 2026-12-15 at 15 38 59" src="https://github.com/user-attachments/assets/791ff968-f164-4636-b4a6-cc133bb3d169" />
+
+
 
 
 
