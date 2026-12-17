@@ -627,6 +627,51 @@ Ik heb schetsen gemaakt van hoe ik de lyrics voor kan gaan geven op mijn site
 
 <img width="1411" height="2047" alt="WhatsApp Image 2026-12-15 at 15 38 59" src="https://github.com/user-attachments/assets/791ff968-f164-4636-b4a6-cc133bb3d169" />
 
+<h1> 16 dec </h1>
+
+om de site meer toegankelijk te maken heb ik de foto's een naam gegeven die een beschrijving geven wat je op de foto ziet, zo kan een blind persoon ook een beeld hebben over wat er op de foto staat. Op deze manier heb ik dat in html aangepast en hierna heb ik dat ook getest en werkte het:
+
+<img width="785" height="212" alt="Scherm­afbeelding 2026-12-10 om 16 21 51" src="https://github.com/user-attachments/assets/d9ef283d-6a21-4a63-b2b2-532f1a88089e" />
+
+<img width="886" height="711" alt="Scherm­afbeelding 2026-12-10 om 16 22 21" src="https://github.com/user-attachments/assets/08003603-34a6-4b8a-859e-f7ace2d4f462" />
+
+Ik heb ook voor toegankelijkheid ervoor gezorgd dat de animaties verdwijnen wanneer mensen er misselijk van worden, dat heb ik op deze manier gedaan:
+
+<img width="460" height="169" alt="Scherm­afbeelding 2026-12-11 om 09 55 12" src="https://github.com/user-attachments/assets/c5ca9912-8313-4983-b964-31916b724547" />
+
+Ik ben begonnen met het sijlen van "let it happen" in codium
+
+<img width="1185" height="854" alt="Scherm­afbeelding 2026-12-16 om 12 21 44" src="https://github.com/user-attachments/assets/4b5f2265-22a4-4f25-8f60-ec9b4f49645e" />
+
+<img width="1216" height="735" alt="Scherm­afbeelding 2026-12-16 om 13 09 37" src="https://github.com/user-attachments/assets/4e97b07b-417b-4f8a-92c1-02687a83134e" />
+
+<h2> practicum </h2>
+
+Ik heb het practicum gevold, het was zeker handig. Ik heb na het practicum ook gelijk wat ervan toegevoegd in mijn eigen digital garden. Het was wel lastig waardoor niet alles perfect werkt maar zo heb ik het zo goed mogelijk gedaan van wat ik kon.
+
+<img width="1233" height="686" alt="Scherm­afbeelding 2026-12-17 om 13 11 50" src="https://github.com/user-attachments/assets/3829db91-5fc7-4371-a290-322d77ba59a9" />
+
+<img width="1200" height="765" alt="Scherm­afbeelding 2026-12-17 om 13 23 17" src="https://github.com/user-attachments/assets/68e1c6af-f039-4e1e-a9a5-46ee2598df91" />
+
+<img width="754" height="474" alt="Scherm­afbeelding 2026-12-17 om 13 25 40" src="https://github.com/user-attachments/assets/6301f6c4-cefe-405a-b1bd-68222b193450" />
+
+<img width="1177" height="583" alt="Scherm­afbeelding 2026-12-17 om 13 36 58" src="https://github.com/user-attachments/assets/e6527f33-01ce-4aca-b5bd-39b532c82903" />
+
+<img width="1181" height="599" alt="Scherm­afbeelding 2026-12-17 om 13 40 11" src="https://github.com/user-attachments/assets/f8bf2faf-1d5e-45de-9db1-c73cdd1721cb" />
+
+Hier heb ik gelijk wat kleins in mijn eigen digital garden toegevoegd
+
+<img width="406" height="160" alt="Scherm­afbeelding 2026-12-17 om 13 45 32" src="https://github.com/user-attachments/assets/d36f5eaf-7095-485e-bcd6-2ac2b14f8a58" />
+
+
+
+
+
+
+
+
+
+
 
 
 
