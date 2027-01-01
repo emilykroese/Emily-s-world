@@ -1276,3 +1276,92 @@ button{
     transition-duration: 0.01ms !important;
   }
 }
+
+h2{
+
+  &:hover {
+    text-shadow: 0 0 40px hotpink;
+}
+}
+
+
+
+/* LET IT HAPPEN TEKST */
+
+
+.music-tekst {
+    font-family: 'Seraphs';
+    padding: 10em;
+    position: relative;
+    color: #ffffff;
+    background-color: #4c3159;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.music-tekst h1 {
+    color: #001463;
+    text-decoration: underline;
+    text-shadow: #ffcc00 1px 0 10px;
+}
+
+.music-tekst h2 {
+    color: #36014f;
+    text-decoration: underline wavy black;
+    text-shadow:
+        1px 1px 2px rgb(43, 64, 255),
+        0 0 1em blue,
+        0 0 .2em blue;
+}
+
+.music-tekst p {
+    text-shadow:
+        1px 1px 2px rgb(43, 64, 255),
+        0 0 1em blue,
+        0 0 .2em blue;
+}
+
+.music-tekst .inside {
+    text-wrap: pretty;
+    display: block;
+    max-width: 40px;
+    overflow-wrap: break-word;
+    text-shadow: 1px 1px 2px #001463;
+    background-color: transparent;
+    border: 1px solid #1b0128;
+}
+
+.music-tekst .let {
+    font-size: 50px;
+}
+
+.music-tekst .spin {
+  display: inline-block;
+  animation: draaien 2s linear infinite;
+}
+
+@keyframes draaien {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.music-tekst p {
+  animation: verschijnen 2s ease-in-out both;
+}
+
+@keyframes verschijnen {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
