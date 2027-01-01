@@ -940,7 +940,7 @@ html:has(#buiten:popover-open)::before {
 /**************************
 * MARK: contactformulier
 **************************/
-
+/* oud
 .submit{
   padding: 10px 20px;
   display: block;
@@ -949,6 +949,40 @@ html:has(#buiten:popover-open)::before {
   font-family: "pixelify";
   font-size: medium;
 }
+*/
+
+.submit {
+  padding: 10px 20px;
+  display: block;
+  background: lightgray;
+  color: black;
+  box-shadow: 0 0 10px var(--submitknop);
+  cursor: pointer;
+  font-family: "Pixelify";
+  font-size: medium;
+  transition: background .3s ease;
+}
+
+/* Als het formulier correct is ingevuld */
+form:valid .submit {
+  background: var(--submitknop);
+  color: black;
+}
+
+/* Light mode */
+html:has([value="light-theme"]:checked) form:valid .submit {
+  background: var(--submitknop);
+  color: rgb(109, 190, 223);
+}
+
+/* Dark mode */
+html:has([value="dark-theme"]:checked) form:valid .submit {
+  background: var(--submitknop);
+  color: white;
+}
+
+
+
 
 html:has([value="dark-theme"]:checked) .submit {
   background: var(--submitknop);
@@ -1364,4 +1398,21 @@ h2{
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+
+.alarm {
+  display: inline-block;
+  color: red;
+  animation: shake 0.3s infinite alternate;
+  font-size: 2em;
+}
+
+@keyframes shake {
+  to { transform: rotate(10deg); }
+}
+
+.spin{
+  font-size: 1.5em;
+  color: #8b5cf6;
 }
